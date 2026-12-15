@@ -134,6 +134,9 @@ export default function SkogsskadeinventeringPage() {
           <li>Daterat, georefererat underlag för försäkrings- och åtgärdsärenden</li>
         </ul>
 
+        <h2>Vad behöver kontrolleras i fält?</h2>
+        <p>En missfärgad trädkrona visar var en närmare kontroll kan behövas. Bilden ensam fastställer inte skadeorsaken. Läs om <Link className="underline" href="/kunskap/barkborre-tidigt">tidiga tecken på granbarkborre</Link> eller använd vår <Link className="underline" href="/kunskap/stormskada-checklista">checklista efter storm</Link> för att prioritera nästa besök.</p>
+
         <h2>Kombinera med andra tjänster</h2>
         <p>
           Skadeinventeringen blir mer komplett tillsammans med{' '}

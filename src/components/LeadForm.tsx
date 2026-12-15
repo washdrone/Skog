@@ -79,7 +79,7 @@ export default function LeadForm({ serviceId }: { serviceId?: string }) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
       })
-      if (res.ok) { setStatus('success'); events.formSubmit() }
+      if (res.ok && (await res.clone().json()).success === true) { setStatus('success'); events.formSubmit() }
       else {
         const body = await res.json().catch(() => null)
         setErrorDetail(body?.detail || body?.error || null)

@@ -32,7 +32,7 @@ export default function CookiepolicyPage() {
 
       <h3>Analys-cookies (valfria)</h3>
       <p>
-        Om Google Analytics är aktiverat används cookies för att samla in anonymiserad besöksstatistik.
+        Google Analytics laddas först när du tillåter analys. Analyscookies används för att mäta besök och förfrågningar.
         IP-adresser anonymiseras och ingen personligt identifierbar information lagras.
       </p>
       <table>
@@ -59,7 +59,7 @@ export default function CookiepolicyPage() {
 
       <h2>Hantera cookies</h2>
       <p>
-        Du kan blockera eller radera cookies via din webbläsares inställningar.
+        Välj Cookieinställningar längst ned på sidan för att ändra eller återkalla ditt val. Vi sparar valet lokalt i din webbläsare när lagring är tillgänglig. Du kan också blockera eller radera cookies via webbläsarens inställningar.
         Observera att vissa funktioner på webbplatsen kan påverkas om du blockerar nödvändiga cookies.
       </p>
 

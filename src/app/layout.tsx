@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import Script from 'next/script'
+import { GoogleAnalytics } from '@/components/AnalyticsConsent'
 import { Playfair_Display, Source_Serif_4, DM_Sans } from 'next/font/google'
 import { COMPANY, OG_DEFAULTS } from '@/lib/seo/business-data'
 import { organizationSchema, websiteSchema } from '@/lib/seo/schema'
@@ -14,19 +14,16 @@ import './globals.css'
  */
 const playfair = Playfair_Display({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
   variable: '--font-playfair',
   display: 'swap',
 })
 const sourceSerif = Source_Serif_4({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
   variable: '--font-source-serif',
   display: 'swap',
 })
 const dmSans = DM_Sans({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
   variable: '--font-dm-sans',
   display: 'swap',
 })
@@ -64,7 +61,6 @@ export const metadata: Metadata = {
   },
 }
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID || 'G-D0DFLHDVJM'
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -79,33 +75,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema()) }}
         />
-        {GA_ID && (
-          <>
-            <Script
-              strategy="afterInteractive"
-              src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-            />
-            <Script
-              id="google-analytics-init"
-              strategy="afterInteractive"
-              dangerouslySetInnerHTML={{
-                __html: `
-                  window.dataLayer = window.dataLayer || [];
-                  function gtag(){dataLayer.push(arguments);}
-                  gtag('js', new Date());
-                  gtag('config', '${GA_ID}', {
-                    page_path: window.location.pathname,
-                  });
-                `,
-              }}
-            />
-          </>
-        )}
       </head>
       <body className="flex min-h-screen flex-col bg-cream-100 text-slate-900 font-body">
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <GoogleAnalytics />
       </body>
     </html>
   )

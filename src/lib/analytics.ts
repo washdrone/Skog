@@ -9,7 +9,9 @@ export function trackEvent(
   params?: Record<string, string | number | boolean>
 ) {
   if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
-    window.gtag('event', eventName, params)
+    try {
+      if (localStorage.getItem('timberdrone-analytics-v1') === 'yes') window.gtag('event', eventName, params)
+    } catch { /* Analytics must never affect delivery. */ }
   }
 }
 
@@ -17,7 +19,6 @@ export function trackEvent(
 export const events = {
   formStart: () => trackEvent('form_start', { form_name: 'lead_skog' }),
   formSubmit: () => {
-    trackEvent('form_submit', { form_name: 'lead_skog' })
     trackEvent('generate_lead', { form_name: 'lead_skog' })
   },
   clickEmail: () => trackEvent('click_email'),
