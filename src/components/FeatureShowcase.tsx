@@ -29,7 +29,7 @@ export default function FeatureShowcase() {
             <ul className="mt-10 border-t border-slate-200">
               {FEATURES.map((feature, idx) => (
                 <li key={feature} className="flex items-center gap-4 py-4 border-b border-slate-100">
-                  <div className="text-[10px] font-mono text-slate-400 font-bold">0{idx + 1}</div>
+                  <div className="text-[10px] font-mono text-slate-600 font-bold">0{idx + 1}</div>
                   <span className="text-sm font-bold text-slate-800 tracking-tight">{feature}</span>
                 </li>
               ))}

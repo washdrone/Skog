@@ -54,7 +54,7 @@ export default function Footer() {
                 className="h-8 w-auto brightness-0 invert"
               />
             </Link>
-            <p className="mt-6 text-sm text-white/50 leading-relaxed font-body">
+            <p className="mt-6 text-sm text-white/70 leading-relaxed font-body">
               Drönarbaserad skogsinventering, trädhöjdsmätning, planträkning och skogsskadeinventering — skogliga beslutsunderlag i hela Sverige.
             </p>
             <div className="mt-6 space-y-2">
@@ -67,7 +67,7 @@ export default function Footer() {
 
           {/* Tjänster */}
           <div>
-            <h3 className="text-xs font-mono font-bold text-white/40 uppercase tracking-widest mb-6">Tjänster</h3>
+            <h3 className="text-xs font-mono font-bold text-white/70 uppercase tracking-widest mb-6">Tjänster</h3>
             <ul className="space-y-3">
               {SERVICE_LINKS.map((link) => (
                 <li key={link.href}>
@@ -79,7 +79,7 @@ export default function Footer() {
 
           {/* Kunskap */}
           <div>
-            <h3 className="text-xs font-mono font-bold text-white/40 uppercase tracking-widest mb-6">Kunskap & Artiklar</h3>
+            <h3 className="text-xs font-mono font-bold text-white/70 uppercase tracking-widest mb-6">Kunskap & Artiklar</h3>
             <ul className="space-y-3">
               {KUNSKAP_LINKS.map((link) => (
                 <li key={link.href}>
@@ -91,7 +91,7 @@ export default function Footer() {
 
           {/* Segment */}
           <div>
-            <h3 className="text-xs font-mono font-bold text-white/40 uppercase tracking-widest mb-6">Målgrupper</h3>
+            <h3 className="text-xs font-mono font-bold text-white/70 uppercase tracking-widest mb-6">Målgrupper</h3>
             <ul className="space-y-3">
               {FORETAG_LINKS.map((link) => (
                 <li key={link.href}>
@@ -106,8 +106,8 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-forest-900 bg-forest-950">
         <div className="container-page flex flex-col md:flex-row items-center justify-between gap-4 py-6">
-          <p className="text-xs font-mono text-white/40">&copy; {new Date().getFullYear()} {COMPANY.name}. Alla rättigheter förbehållna.</p>
-          <div className="flex gap-6 text-xs font-bold text-white/50">
+          <p className="text-xs font-mono text-white/70">&copy; {new Date().getFullYear()} {COMPANY.name}. Alla rättigheter förbehållna.</p>
+          <div className="flex gap-6 text-xs font-bold text-white/70">
             <Link href="/integritetspolicy" className="hover:text-white transition-colors">Integritetspolicy</Link>
             <Link href="/cookiepolicy" className="hover:text-white transition-colors">Cookiepolicy</Link>
           </div>

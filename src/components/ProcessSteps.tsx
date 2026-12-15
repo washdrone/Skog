@@ -22,7 +22,7 @@ export default function ProcessSteps({ steps }: { steps: Step[] }) {
           {steps.map((step) => (
             <div key={step.number} className="panel p-8 flex flex-col items-start relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-16 h-16 bg-mapping-grid opacity-[0.05]" />
-              <div className="text-[10px] font-mono font-bold text-forest-400 mb-6">STEG 0{step.number}</div>
+              <div className="text-[10px] font-mono font-bold text-forest-600 mb-6">STEG 0{step.number}</div>
               <h3 className="text-xl font-bold text-slate-900 mb-3">{step.title}</h3>
               <p className="text-sm leading-relaxed text-slate-600 font-body flex-grow">{step.description}</p>
               <div className="mt-6 w-full h-1 bg-slate-100 group-hover:bg-forest-500 transition-colors" />

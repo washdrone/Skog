@@ -228,7 +228,7 @@ export default function HomePage() {
               <div className="p-8 sm:p-10 flex flex-col flex-grow">
                 <div className="flex justify-between items-start mb-6">
                   <h3 className="text-2xl font-bold text-slate-900">Inventering & Höjddata</h3>
-                  <div className="text-xs font-mono text-slate-400 bg-slate-100 px-2 py-1 rounded-sm border border-slate-200">
+                  <div className="text-xs font-mono text-slate-600 bg-slate-100 px-2 py-1 rounded-sm border border-slate-200">
                     RGB / HÖJD
                   </div>
                 </div>
@@ -261,7 +261,7 @@ export default function HomePage() {
               <div className="p-8 sm:p-10 flex flex-col flex-grow">
                 <div className="flex justify-between items-start mb-6">
                   <h3 className="text-2xl font-bold text-slate-900">Skogsskadeinventering</h3>
-                  <div className="text-xs font-mono text-slate-400 bg-slate-100 px-2 py-1 rounded-sm border border-slate-200">
+                  <div className="text-xs font-mono text-slate-600 bg-slate-100 px-2 py-1 rounded-sm border border-slate-200">
                     STORM / INSEKT
                   </div>
                 </div>
@@ -305,7 +305,7 @@ export default function HomePage() {
                 {/* Horizontal marker line */}
                 <div className="absolute top-0 left-0 w-3 h-px bg-slate-300 group-hover:bg-forest-500 transition-colors" />
 
-                <div className="text-[10px] font-mono font-bold text-forest-400 mb-2">0{i + 1}</div>
+                <div className="text-[10px] font-mono font-bold text-forest-600 mb-2">0{i + 1}</div>
                 <h3 className="font-bold text-slate-900 text-lg tracking-tight">{item.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600 font-body">{item.desc}</p>
               </div>
