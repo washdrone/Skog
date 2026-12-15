@@ -11,7 +11,9 @@
     "lint": "next lint",
     "seo:audit": "node scripts/seo-audit.mjs",
     "seo:lastmod": "node scripts/generate-lastmod.mjs",
-    "seo:indexnow": "node scripts/submit-indexnow.mjs"
+    "seo:indexnow": "node scripts/submit-indexnow.mjs",
+    "seo:verify": "node scripts/verify-routes.mjs",
+    "postbuild": "node scripts/verify-routes.mjs"
   },
   "repository": {
     "type": "git",

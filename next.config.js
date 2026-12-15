@@ -96,7 +96,6 @@ const nextConfig = {
       {
         source: '/:path*',
         headers: [
-          { key: 'X-Robots-Tag', value: 'index, follow' },
           // Säkerhetsheaders — påverkar Trust-signaler och skyddar besökare
           { key: 'X-Content-Type-Options', value: 'nosniff' },
           { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
@@ -106,8 +105,7 @@ const nextConfig = {
         ],
       },
       {
-        // API-rutter ska aldrig indexeras (robots.txt blockerar crawl,
-        // men noindex-headern täcker även URL:er som nås via extern länk)
+        // noindex gäller klienter som får läsa svaret. Blockerade robotar ser inte headern.
         source: '/api/:path*',
         headers: [
           { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
