@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import { events } from '@/lib/analytics'
 
 const id = process.env.NEXT_PUBLIC_GA_ID || 'G-D0DFLHDVJM'
 const key = 'timberdrone-analytics-v1'
@@ -46,6 +47,14 @@ export function GoogleAnalytics() {
     try { choice = localStorage.getItem(key) } catch { /* session only */ }
     if (choice === 'yes') applyChoice(true)
     else if (choice !== 'no') setOpen(true)
+  }, [])
+  // E-post är enda kontaktvägen utöver formuläret. En lyssnare fångar alla mailto-länkar.
+  useEffect(() => {
+    const onClick = (e: MouseEvent) => {
+      if (e.target instanceof Element && e.target.closest('a[href^="mailto:"]')) events.clickEmail()
+    }
+    document.addEventListener('click', onClick)
+    return () => document.removeEventListener('click', onClick)
   }, [])
   if (!id) return null
   function choose(ok: boolean) {
