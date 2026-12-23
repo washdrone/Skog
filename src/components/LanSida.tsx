@@ -14,6 +14,16 @@ import RegionLinks, { type RegionKey } from '@/components/RegionLinks'
  * femårsmedelvärde med mittår 2023, hämtade 2026-12-23:
  * tabell 3.3 (areal, ägare, huggningsklass), 3.19 (virkesförråd), 3.1a (beståndstyp).
  */
+const TJANSTER = [
+  { label: 'Skogsinventering: volym och areal', href: '/tjanster/skogsinventering' },
+  { label: 'Skogsskador efter storm och barkborre', href: '/tjanster/skogsskadeinventering' },
+  { label: 'Planträkning', href: '/tjanster/plantrakning' },
+  { label: 'Trädhöjd', href: '/tjanster/tradhojdsmatning' },
+  { label: 'Beståndsinventering', href: '/tjanster/bestandsinventering' },
+  { label: 'Underlag till skogsbruksplan', href: '/tjanster/skogsbruksplan-underlag' },
+  { label: 'Årsavtal med återkommande flygning', href: '/tjanster/arsavtal' },
+]
+
 export interface LanSidaProps {
   region: RegionKey
   path: string
@@ -77,6 +87,19 @@ export default function LanSida({ region, path, name, lead, facts, faq, children
             , mittår 2023.
           </p>
           <div className="prose-forest mt-10">{children}</div>
+          <h2 className="mt-12 text-heading-lg text-slate-900">Allt vi kan mäta i {name}</h2>
+          <ul className="mt-5 grid gap-2 sm:grid-cols-2">
+            {TJANSTER.map((t) => (
+              <li key={t.href}>
+                <Link
+                  href={t.href}
+                  className="block rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-forest-700 hover:border-forest-400"
+                >
+                  {t.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
