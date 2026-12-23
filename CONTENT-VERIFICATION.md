@@ -102,7 +102,7 @@
 |---|-----------|-----------------|--------|---------------|-------|
 | F1 | Drönare: DJI Matrice 400 och DJI Matrice 4E | om-oss, llms.txt | VERIFIERAD | Ägaren (chat) | 2026-08-03 |
 | F2 | Ingen kameramodell/sensormodell nämns | Multispektral-, ortofoto-, LiDAR-sidor | SAKNAS | | |
-| F8 | Multispektral kamera finns | Barkborre, skogsskadeinventering, kostnad, llms.txt | VERIFIERAD att den finns. Modell och våglängder SAKNAS, därför inget löfte om tidig upptäckt | Ägaren (chat) | 2026-12-23 |
+| F8 | Multispektral kamera finns | Barkborre, skogsskadeinventering, kostnad, llms.txt | VERIFIERAD — flera olika kameror finns. Ägarens beslut: ingen modell nämns på sajten. Inget löfte om tidig upptäckt | Ägaren (chat) | 2026-12-23 |
 | F3 | "5-bands multispektral sensor" med specifika våglängder (~475, ~560, ~668, ~717, ~842 nm) | Multispektralanalys, vegetationsanalys | EJ VERIFIERAD — verkar vara MicaSense men aldrig namngivet | | |
 | F4 | "DLS" (Downwelling Light Sensor) nämns | Vegetationsanalys, uppföljning-sidor | EJ VERIFIERAD — sensortyp/modell ej specificerad | | |
 | F5 | RTK-kapacitet | om-oss, skogsinventering | VERIFIERAD — RTK bekräftad (specifikt GNSS-system ej namngivet) | Ägaren (chat) | 2026-08-03 |
