@@ -7,7 +7,7 @@ import Link from 'next/link'
 
 const TITLE = 'Vad kostar en skogsbruksplan?'
 const DESCRIPTION =
-  'En skogsbruksplan kostar oftast 120–180 kr per hektar plus en startavgift på cirka 4 000 kr. Räkneexempel för 20, 50 och 100 hektar och gratis alternativ.'
+  'En skogsbruksplan kostar oftast 120–180 kr per hektar plus en startavgift på cirka 4 000 kr. Räkneexempel för 20, 50 och 100 hektar och gratis alternativ.'
 
 export const metadata = createMetadata({
   title: TITLE,
@@ -25,7 +25,7 @@ const faqItems = [
   {
     question: 'Vad kostar det att göra en skogsbruksplan?',
     answer:
-      'Oftast 120–180 kr per hektar plus en startavgift på cirka 4 000 kr. För 50 hektar motsvarar det ungefär 11 500–16 000 kr hos de tre leverantörer vi jämförde i december 2026.',
+      'Oftast 120–180 kr per hektar plus en startavgift på cirka 4 000 kr. För 50 hektar motsvarar det ungefär 11 500–16 000 kr hos de tre leverantörer vi jämförde i december 2026.',
   },
   {
     question: 'Vem upprättar en skogsbruksplan?',
@@ -92,8 +92,8 @@ export default function SkogsbruksplanKostnadPage() {
         <div className="container-page max-w-3xl prose-forest">
           {/* Prisuppgifter: tre leverantörers öppna sidor 2026-12-23, se CONTENT-VERIFICATION A8 */}
           <p>
-            En skogsbruksplan kostar oftast 120–180 kr per hektar plus en startavgift på cirka
-            4 000 kr. För 50 hektar motsvarar det ungefär 11 500–16 000 kr. Priset beror på areal, om planen
+            En skogsbruksplan kostar oftast 120–180 kr per hektar plus en startavgift på cirka
+            4 000 kr. För 50 hektar motsvarar det ungefär 11 500–16 000 kr. Priset beror på areal, om planen
             är ny eller ska uppdateras och om den ska användas för certifiering.
           </p>
 
@@ -103,9 +103,9 @@ export default function SkogsbruksplanKostnadPage() {
               <tr className="border-b-2 border-slate-200"><th className="py-3 pr-4 text-left font-semibold text-slate-900">Produktiv skogsmark</th><th className="py-3 pr-4 text-left font-semibold text-slate-900">Lägst</th><th className="py-3 pr-4 text-left font-semibold text-slate-900">Högst</th></tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
-              <tr><td className="py-3 pr-4 font-medium text-slate-700">20 hektar</td><td className="py-3 pr-4 text-slate-600">cirka 7 300 kr</td><td className="py-3 pr-4 text-slate-600">cirka 16 000 kr</td></tr>
-              <tr><td className="py-3 pr-4 font-medium text-slate-700">50 hektar</td><td className="py-3 pr-4 text-slate-600">cirka 11 500 kr</td><td className="py-3 pr-4 text-slate-600">cirka 16 000 kr</td></tr>
-              <tr><td className="py-3 pr-4 font-medium text-slate-700">100 hektar</td><td className="py-3 pr-4 text-slate-600">cirka 16 000 kr</td><td className="py-3 pr-4 text-slate-600">cirka 22 000 kr</td></tr>
+              <tr><td className="py-3 pr-4 font-medium text-slate-700">20 hektar</td><td className="py-3 pr-4 text-slate-600">cirka 7 300 kr</td><td className="py-3 pr-4 text-slate-600">cirka 16 000 kr</td></tr>
+              <tr><td className="py-3 pr-4 font-medium text-slate-700">50 hektar</td><td className="py-3 pr-4 text-slate-600">cirka 11 500 kr</td><td className="py-3 pr-4 text-slate-600">cirka 16 000 kr</td></tr>
+              <tr><td className="py-3 pr-4 font-medium text-slate-700">100 hektar</td><td className="py-3 pr-4 text-slate-600">cirka 16 000 kr</td><td className="py-3 pr-4 text-slate-600">cirka 22 000 kr</td></tr>
             </tbody>
           </table>
           <p>

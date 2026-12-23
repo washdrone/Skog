@@ -16,7 +16,7 @@ const faqItems = [
   {
     question: 'Finns det drönarinventering av skog för privata skogsägare?',
     answer:
-      'Ja. Vi flyger åt privata skogsägare i hela Sverige. En inventering kostar från 11 900 kr för upp till 50 hektar, exklusive moms och resa. I priset ingår ortofoto, skadekarta och en kort rapport.',
+      'Ja. Vi flyger åt privata skogsägare i hela Sverige. En inventering kostar från 11 900 kr för upp till 50 hektar, exklusive moms och resa. I priset ingår ortofoto, skadekarta och en kort rapport.',
   },
   {
     question: 'Hur stor areal kan ni flyga åt mig som privat skogsägare?',
@@ -92,7 +92,7 @@ export default function SkogsagarePage() {
             </p>
 
             <p>
-              Priset börjar på 11 900 kr för upp till 50 hektar, exklusive moms och resa. Se <Link href="/kunskap/skogsinventering-kostnad" className="text-forest-600 underline hover:text-forest-800">pris per areal</Link>, <Link href="/kunskap/skogsbruksplan-kostnad" className="text-forest-600 underline hover:text-forest-800">vad en skogsbruksplan kostar</Link> och <Link href="/kunskap/virkesforrad" className="text-forest-600 underline hover:text-forest-800">hur du räknar ut virkesförrådet</Link>.
+              Priset börjar på 11 900 kr för upp till 50 hektar, exklusive moms och resa. Se <Link href="/kunskap/skogsinventering-kostnad" className="text-forest-600 underline hover:text-forest-800">pris per areal</Link>, <Link href="/kunskap/skogsbruksplan-kostnad" className="text-forest-600 underline hover:text-forest-800">vad en skogsbruksplan kostar</Link> och <Link href="/kunskap/virkesforrad" className="text-forest-600 underline hover:text-forest-800">hur du räknar ut virkesförrådet</Link>.
             </p>
 
             <h2>Bättre översikt utan dyr fältinventering</h2>

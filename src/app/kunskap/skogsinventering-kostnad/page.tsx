@@ -8,7 +8,7 @@ import Link from 'next/link'
 export const metadata = createMetadata({
   title: 'Vad kostar skogsinventering? Priser per areal',
   description:
-    'Skogsinventering kostar från 11 900 kr för upp till 50 hektar, exklusive moms och resa. Se pris per areal, vad som ingår och vad som påverkar priset.',
+    'Skogsinventering kostar från 11 900 kr för upp till 50 hektar, exklusive moms och resa. Se pris per areal, vad som ingår och vad som påverkar priset.',
   path: '/kunskap/skogsinventering-kostnad',
 })
 
@@ -30,12 +30,12 @@ const faqItems = [
   {
     question: 'Vad kostar skogsinventering med drönare?',
     answer:
-      'Från 11 900 kr för upp till 50 hektar och från 16 900 kr för upp till 100 hektar, exklusive moms och resa. I priset ingår flygning, ortofoto, skadekarta och en kort rapport. Större ytor, LiDAR och multispektral flygning offereras.',
+      'Från 11 900 kr för upp till 50 hektar och från 16 900 kr för upp till 100 hektar, exklusive moms och resa. I priset ingår flygning, ortofoto, skadekarta och en kort rapport. Större ytor, LiDAR och multispektral flygning offereras.',
   },
   {
     question: 'Vad kostar det per hektar?',
     answer:
-      'Vid 50 hektar motsvarar från-priset 238 kr per hektar och vid 100 hektar 169 kr per hektar, exklusive moms och resa. Priset per hektar sjunker med arealen, eftersom planering och uppställning kostar ungefär lika mycket oavsett yta.',
+      'Vid 50 hektar motsvarar från-priset 238 kr per hektar och vid 100 hektar 169 kr per hektar, exklusive moms och resa. Priset per hektar sjunker med arealen, eftersom planering och uppställning kostar ungefär lika mycket oavsett yta.',
   },
   {
     question: 'Varför varierar priset så mycket mellan olika uppdrag?',
@@ -108,7 +108,7 @@ export default function SkogsinventeringKostnadPage() {
             articleSchema({
               headline: 'Vad kostar skogsinventering?',
               description:
-                'Skogsinventering kostar från 11 900 kr för upp till 50 hektar, exklusive moms och resa. Se pris per areal, vad som ingår och vad som påverkar priset.',
+                'Skogsinventering kostar från 11 900 kr för upp till 50 hektar, exklusive moms och resa. Se pris per areal, vad som ingår och vad som påverkar priset.',
               url: '/kunskap/skogsinventering-kostnad',
               datePublished: ARTICLE_DATES.published,
               dateModified: ARTICLE_DATES.modified,
@@ -126,7 +126,7 @@ export default function SkogsinventeringKostnadPage() {
 
       <section className="gradient-hero section-padding">
         <div className="container-page max-w-3xl">
-          <h1 className="text-display text-white sm:text-display-lg">
+          <h1 className="text-[2.5rem] font-bold leading-tight tracking-tight text-white font-display sm:text-display-lg">
             Vad kostar skogsinventering?
           </h1>
           <p className="mt-5 text-lg text-white/60 leading-relaxed">
@@ -140,8 +140,8 @@ export default function SkogsinventeringKostnadPage() {
         <div className="container-page max-w-3xl prose-forest">
           {/* Från-priser: ägarens villkor 2026-12-23, minst tre källor bakom varje pris (CONTENT-VERIFICATION A7) */}
           <p>
-            En skogsinventering kostar från 11 900 kr för upp till 50 hektar och från
-            16 900 kr för upp till 100 hektar, exklusive moms och resa. I priset ingår
+            En skogsinventering kostar från 11 900 kr för upp till 50 hektar och från
+            16 900 kr för upp till 100 hektar, exklusive moms och resa. I priset ingår
             flygning, ortofoto, skadekarta och en kort rapport. Slutpriset beror på areal,
             avstånd och vilka mätvärden du behöver.
           </p>
@@ -158,12 +158,12 @@ export default function SkogsinventeringKostnadPage() {
             <tbody className="divide-y divide-slate-100">
               <tr>
                 <td className="py-3 pr-4 font-semibold text-forest-700">Upp till 50 hektar</td>
-                <td className="py-3 pr-4 text-slate-600">Från 11 900 kr</td>
+                <td className="py-3 pr-4 text-slate-600">Från 11 900 kr</td>
                 <td className="py-3 text-slate-600">Flygning, ortofoto, skadekarta och kort rapport</td>
               </tr>
               <tr>
                 <td className="py-3 pr-4 font-semibold text-forest-700">Upp till 100 hektar</td>
-                <td className="py-3 pr-4 text-slate-600">Från 16 900 kr</td>
+                <td className="py-3 pr-4 text-slate-600">Från 16 900 kr</td>
                 <td className="py-3 text-slate-600">Flygning, ortofoto, skadekarta och kort rapport</td>
               </tr>
               <tr>
