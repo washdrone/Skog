@@ -22,6 +22,11 @@ export type RegionKey =
   | 'dalarna'
   | 'vasternorrland'
   | 'jamtland'
+  | 'norrbotten'
+  | 'vasterbotten'
+  | 'gavleborg'
+  | 'varmland'
+  | 'vastra-gotaland'
 
 interface RegionNode {
   label: string
@@ -38,37 +43,38 @@ export const REGIONS: Record<RegionKey, RegionNode> = {
   norrland: {
     label: 'Norrland',
     href: '/platser/skogsinventering-norrland',
-    children: ['jamtland', 'vasternorrland'],
+    children: ['norrbotten', 'vasterbotten', 'jamtland', 'vasternorrland', 'gavleborg'],
     siblings: ['svealand', 'smaland'],
   },
   svealand: {
     label: 'Svealand',
     href: '/platser/skogsinventering-svealand',
-    children: ['dalarna', 'stockholm'],
+    children: ['dalarna', 'varmland', 'stockholm'],
     siblings: ['norrland', 'smaland'],
   },
   smaland: {
     label: 'Småland & Götaland',
     href: '/platser/skogsinventering-smaland',
+    children: ['vastra-gotaland'],
     siblings: ['svealand', 'norrland'],
   },
   jamtland: {
     label: 'Jämtland',
     href: '/platser/skogsinventering-jamtland',
     parent: 'norrland',
-    siblings: ['vasternorrland'],
+    siblings: ['vasternorrland', 'vasterbotten', 'dalarna'],
   },
   vasternorrland: {
     label: 'Västernorrland',
     href: '/platser/skogsinventering-vasternorrland',
     parent: 'norrland',
-    siblings: ['jamtland'],
+    siblings: ['jamtland', 'vasterbotten', 'gavleborg'],
   },
   dalarna: {
     label: 'Dalarna',
     href: '/platser/skogsinventering-dalarna',
     parent: 'svealand',
-    siblings: ['stockholm'],
+    siblings: ['gavleborg', 'varmland', 'jamtland'],
   },
   stockholm: {
     label: 'Stockholm & Uppsala',
@@ -76,6 +82,65 @@ export const REGIONS: Record<RegionKey, RegionNode> = {
     parent: 'svealand',
     siblings: ['dalarna'],
   },
+  norrbotten: {
+    label: 'Norrbotten',
+    href: '/platser/skogsinventering-norrbotten',
+    parent: 'norrland',
+    siblings: ['vasterbotten'],
+  },
+  vasterbotten: {
+    label: 'Västerbotten',
+    href: '/platser/skogsinventering-vasterbotten',
+    parent: 'norrland',
+    siblings: ['norrbotten', 'jamtland', 'vasternorrland'],
+  },
+  gavleborg: {
+    label: 'Gävleborg',
+    href: '/platser/skogsinventering-gavleborg',
+    parent: 'norrland',
+    siblings: ['dalarna', 'vasternorrland', 'jamtland'],
+  },
+  varmland: {
+    label: 'Värmland',
+    href: '/platser/skogsinventering-varmland',
+    parent: 'svealand',
+    siblings: ['dalarna', 'vastra-gotaland'],
+  },
+  'vastra-gotaland': {
+    label: 'Västra Götaland',
+    href: '/platser/skogsinventering-vastra-gotaland',
+    parent: 'smaland',
+    siblings: ['varmland'],
+  },
+}
+
+/** Länen med mest produktiv skogsmark, i storleksordning (SLU, mittår 2023). */
+export const SKOGSLAN: RegionKey[] = [
+  'norrbotten',
+  'vasterbotten',
+  'jamtland',
+  'dalarna',
+  'vasternorrland',
+  'gavleborg',
+  'varmland',
+  'vastra-gotaland',
+]
+
+export function SkogslanLinks() {
+  return (
+    <ul className="mt-5 flex flex-wrap gap-2">
+      {SKOGSLAN.map((key) => (
+        <li key={key}>
+          <Link
+            href={REGIONS[key].href}
+            className="inline-block rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:border-forest-400 hover:text-forest-700"
+          >
+            {REGIONS[key].label}
+          </Link>
+        </li>
+      ))}
+    </ul>
+  )
 }
 
 function RegionCard({ node, prefix }: { node: RegionNode; prefix: string }) {

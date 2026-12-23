@@ -92,11 +92,11 @@ export default function NorrlandPage() {
 
             <h2 className="text-heading-xl text-slate-900">Län vi täcker i Norrland</h2>
             <ul>
-              <li>Norrbottens län</li>
-              <li>Västerbottens län</li>
-              <li>Jämtlands län</li>
-              <li>Västernorrlands län</li>
-              <li>Gävleborgs län</li>
+              <li><Link href="/platser/skogsinventering-norrbotten" className="text-forest-600 underline hover:text-forest-800">Norrbottens län</Link></li>
+              <li><Link href="/platser/skogsinventering-vasterbotten" className="text-forest-600 underline hover:text-forest-800">Västerbottens län</Link></li>
+              <li><Link href="/platser/skogsinventering-jamtland" className="text-forest-600 underline hover:text-forest-800">Jämtlands län</Link></li>
+              <li><Link href="/platser/skogsinventering-vasternorrland" className="text-forest-600 underline hover:text-forest-800">Västernorrlands län</Link></li>
+              <li><Link href="/platser/skogsinventering-gavleborg" className="text-forest-600 underline hover:text-forest-800">Gävleborgs län</Link></li>
             </ul>
           </div>
         </div>

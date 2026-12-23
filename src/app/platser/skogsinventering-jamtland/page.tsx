@@ -1,143 +1,64 @@
 import { createMetadata } from '@/lib/metadata'
-import { breadcrumbSchema, faqSchema } from '@/lib/schema'
-import Breadcrumbs from '@/components/Breadcrumbs'
-import FAQ from '@/components/FAQ'
-import CTABand from '@/components/CTABand'
-import RegionLinks from '@/components/RegionLinks'
+import LanSida from '@/components/LanSida'
 import Link from 'next/link'
 
+const PATH = '/platser/skogsinventering-jamtland'
+
 export const metadata = createMetadata({
-  title: 'Skogsinventering med drönare i Jämtland',
+  title: "Skogsinventering i Jämtland och Härjedalen",
   description:
-    'Drönarbaserad skogsinventering i Jämtlands län. Fjällnära skogar, stora sammanhängande arealer och svårtillgänglig terräng i Jämtland och Härjedalen.',
-  path: '/platser/skogsinventering-jamtland',
+    "Skogsinventering i Jämtlands län: gran, tall och landets största contortaarealer. Se virkesförråd, ägare och vad du bör kontrollera efter storm och snö.",
+  path: PATH,
 })
+
+const FACTS = [
+  { value: "2,6 milj. ha", label: "produktiv skogsmark utanför skyddade områden" },
+  { value: "44 %", label: "ägs av enskilda skogsägare" },
+  { value: "131 m³sk/ha", label: "virkesförråd i snitt, landet 142" },
+  { value: "35 %", label: "är slutavverkningsskog" },
+]
 
 const FAQ_ITEMS = [
   {
-    question: 'Kan ni flyga i fjällnära områden i Jämtland?',
+    question: "Hur mycket contorta finns det i Jämtland?",
     answer:
-      'Ja. Vi utför uppdrag i fjällnära skogsområden och anpassar flygplaneringen efter lokala förhållanden. Vissa fjällområden kan ha restriktioner kopplade till naturskydd eller rennäring, vilket vi utreder och tar hänsyn till vid planering av uppdraget.',
+      "Omkring 189 000 hektar contortaskog, enligt SLU:s Riksskogstaxering. Det är mest av alla län och ungefär 40 procent av landets contortaskog.",
   },
   {
-    question: 'Hur påverkar de korta säsongerna flygmöjligheterna?',
+    question: "Arbetar ni även i Härjedalen?",
     answer:
-      'Jämtland har kortare flygsäsonger än södra Sverige på grund av snöförhållanden och ljustillgång. Huvudsäsongen sträcker sig från juni till september, men vi kan genomföra flygningar även under sen vår och tidig höst beroende på lokala förhållanden. Vid akuta behov mobiliserar vi oavsett årstid.',
+      "Ja, vi tar uppdrag i hela Sverige. Resan räknas in i offerten så att du ser hela kostnaden innan du beställer.",
   },
   {
-    question: 'Hur hanterar ni de stora avstånden i Jämtland?',
+    question: "När bör jag kontrollera skogen efter storm?",
     answer:
-      'Vi planerar logistiken noggrant för att maximera flygeffektiviteten per uppdragsdag. För stora skogsinnehav i avlägsna områden planerar vi flerdagsuppdrag. Resekostnad kan tillkomma beroende på avstånd och specificeras alltid i offerten.',
-  },
-  {
-    question: 'Täcker ni även Härjedalen?',
-    answer:
-      'Ja. Vi utför uppdrag i hela Jämtlands län, vilket inkluderar både Jämtland och Härjedalen. Från Strömsund i norr till Sveg i söder och från fjällkedjan i väster till länsgränsen i öster.',
+      "Så snart det är säkert att vara där. Gå aldrig ensam in bland stormfällda träd. Från luften går det att se omfattningen utan att gå in i skadeområdet.",
   },
 ]
 
 export default function JamtlandPage() {
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            breadcrumbSchema([
-              { name: 'Hem', url: '/' },
-              { name: 'Platser', url: '/platser' },
-              { name: 'Jämtland', url: '/platser/skogsinventering-jamtland' },
-            ])
-          ),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqSchema(FAQ_ITEMS)),
-        }}
-      />
-
-      <Breadcrumbs items={[{ label: 'Platser' }, { label: 'Jämtland' }]} />
-
-      <header className="relative overflow-hidden gradient-hero py-14 sm:py-20">
-        <div className="absolute inset-0 bg-grid" />
-        <div className="relative container-page max-w-3xl mx-auto text-center">
-          <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-            Skogsinventering med drönare i Jämtland
-          </h1>
-          <p className="mt-4 mx-auto max-w-2xl text-lg leading-relaxed text-white/60">
-            Professionell drönarbaserad kartläggning av skog i Jämtlands län. Anpassad för fjällnära skogar, stora sammanhängande arealer och alpina förhållanden i Jämtland och Härjedalen.
-          </p>
-        </div>
-      </header>
-
-      {/* Regional content */}
-      <section className="section-padding">
-        <div className="container-page max-w-3xl mx-auto">
-          <div className="prose prose-slate max-w-none">
-            <h2 className="text-heading-xl text-slate-900">Drönarinventering anpassad för Jämtlands skogar</h2>
-            <p>
-              Jämtlands län är Sveriges till ytan tredje största län och har en landskapsbild präglad av fjäll, vidsträckta skogsområden och stora sjöar. Skogen i Jämtland sträcker sig från produktiva barrskogar i de östra dalarna till gles fjällbjörkskog vid trädgränsen. Denna variation skapar unika förutsättningar för skogsbruk och ställer särskilda krav på inventering och förvaltning.
-            </p>
-            <p>
-              Den fjällnära skogen i Jämtland har ofta ett särskilt skyddsvärde, och gränsen mellan produktionsskog och skyddad skog kan vara svår att avgöra utan aktuell kartdata. Drönarbaserad inventering ger skogsägare och förvaltare en detaljerad bild av beståndsstruktur, trädgränser och vegetationstyper — information som är värdefull både för skogsbruksplanering och för dialog med myndigheter om naturvårdshänsyn.
-            </p>
-            <p>
-              Stora delar av Jämtlands skogsmark ligger avlägset från bebyggelse och har begränsad väginfrastruktur. Traditionell fältinventering i dessa områden kräver lång restid och innebär höga kostnader. Drönare kan kartlägga skogsmark effektivt utan att personal behöver ta sig långt in i terrängen, vilket gör metoden särskilt lämplig för Jämtlands förhållanden.
-            </p>
-            <p>
-              Jämtland och Härjedalen har också ett betydande inslag av rennäring, vilket påverkar skogsbruket och kräver samverkan mellan markägare och samebyar. Aktuell kartdata från drönarinventering kan bidra till bättre underlag för denna samverkan. Vi levererar data i SWEREF99 TM som kan importeras direkt i pcSKOG, QGIS eller ArcGIS, och anpassar leveranserna efter era behov.
-            </p>
-
-            <h2 className="text-heading-xl text-slate-900">Områden vi täcker i Jämtland</h2>
-            <ul>
-              <li>Östra Jämtland — Östersund, Bräcke och Ragunda</li>
-              <li>Västra Jämtland — Åre, Krokom och fjällnära skogsområden</li>
-              <li>Norra Jämtland — Strömsund och Berg</li>
-              <li>Härjedalen — Sveg, Hede och Funäsdalen</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      {/* Services */}
-      <section className="relative bg-cream-200/50 section-padding overflow-hidden">
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-forest-500/[0.03] blur-[100px]" />
-        <div className="container-page relative">
-          <div className="text-center">
-            <span className="badge">Tjänster i Jämtland</span>
-            <h2 className="mt-4 text-heading-xl text-slate-900 sm:text-display">Tillgängliga tjänster</h2>
-            <p className="mx-auto mt-4 max-w-2xl text-slate-500">
-              Samtliga våra drönarbaserade mättjänster är tillgängliga i Jämtland.
-            </p>
-          </div>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              { label: 'Arealmätning', href: '/tjanster/skogsinventering' },
-              { label: 'Inventering & översikt', href: '/tjanster/bestandsinventering' },
-              { label: 'Avverkningsunderlag', href: '/tjanster/skogsbruksplan-underlag' },
-              { label: 'Skogsskadeinventering', href: '/tjanster/skogsskadeinventering' },
-              { label: 'Planträkning', href: '/tjanster/plantrakning' },
-              { label: 'Trädhöjdsmätning', href: '/tjanster/tradhojdsmatning' },
-            ].map((svc) => (
-              <Link
-                key={svc.href}
-                href={svc.href}
-                className="rounded-2xl border border-slate-200/80 bg-white p-5 text-center text-sm font-medium text-slate-700 transition-all duration-300 hover:border-forest-200 hover:shadow-lg hover:shadow-forest-500/[0.05] hover:-translate-y-0.5"
-              >
-                {svc.label}
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <RegionLinks current="jamtland" />
-
-
-      <FAQ items={FAQ_ITEMS} />
-      <CTABand ctaHref="/offert" />
-    </>
+    <LanSida
+      region="jamtland"
+      path={PATH}
+      name="Jämtland"
+      lead="Jämtland och Härjedalen har 2,6 miljoner hektar brukad skog. Vi hjälper dig att se vad som är moget, vad som är skadat och var gränserna går."
+      facts={FACTS}
+      faq={FAQ_ITEMS}
+    >
+      <h2>Gran, tall och mycket contorta</h2>
+      <p>Skogen i Jämtlands län delas ganska jämnt mellan granskog, 35 procent, och tallskog, 32 procent. Det som sticker ut är contortan. Här finns 189 000 hektar contortaskog, vilket är omkring 40 procent av all contortaskog i Sverige.</p>
+      <p>Privata aktiebolag äger 46 procent av skogen, något mer än de enskilda ägarna. Det är alltså vanligt att ha ett skogsbolag som granne. Tydliga beståndsgränser och en aktuell karta gör det lättare att komma överens om vägar, avverkning och rågångar.</p>
+      <h2>Storm och snö tar contortan först</h2>
+      <p>I januari 2025 skadade en storm <a href="https://www.skogsstyrelsen.se/globalassets/om-oss/rapporter/rapporter-2026/rapport-2026-05-skogsskador-i-sverige-2025.pdf" className="text-forest-600 underline hover:text-forest-800">omkring 350 000 skogskubikmeter i norra Jämtland</a>. Contortan drabbades hårdast, enligt Skogsstyrelsen. Samma rapport beskriver barkskador från kronhjort som ett allvarligt lokalt problem i länet och mer törskate i Härjedalen.</p>
+      <p>Har du contorta eller nygallrad skog är det klokt att kontrollera den efter hårt väder. En <Link href="/tjanster/skogsskadeinventering" className="text-forest-600 underline hover:text-forest-800">skogsskadeinventering</Link> visar var träd ligger eller lutar, så att du slipper gå igenom hela fastigheten till fots.</p>
+      <h2>En tredjedel är redo för avverkning</h2>
+      <p>35 procent av skogen är slutavverkningsskog. I hela landet är andelen 32 procent. Äger du äldre skog är frågan ofta i vilken ordning bestånden ska tas. Då behöver du volym, höjd och areal för varje <Link href="/tjanster/bestandsinventering" className="text-forest-600 underline hover:text-forest-800">bestånd</Link>, inte bara ett snitt för fastigheten.</p>
+      <p>Ligger skogen ovanför gränsen för fjällnära skog krävs <a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/proposition/tydligare-bestammelser-om-ersattning-vid-avslag-pa_h903207/html/" className="text-forest-600 underline hover:text-forest-800">tillstånd från Skogsstyrelsen</a> före slutavverkning.</p>
+      <h2>Vad kan 50 hektar innehålla?</h2>
+      <p>Räknat på länets snitt: 6 550 skogskubikmeter. Skillnaden mellan ett hygge och ett moget granbestånd är stor, så använd siffran bara som jämförelse. Se också <Link href="/kunskap/skogsinventering-kostnad" className="text-forest-600 underline hover:text-forest-800">priser för inventering</Link>.</p>
+      <h2>Kommuner i länet</h2>
+      <p>Berg, Bräcke, Härjedalen, Krokom, Ragunda, Strömsund, Åre och Östersund.</p>
+    </LanSida>
   )
 }

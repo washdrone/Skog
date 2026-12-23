@@ -92,8 +92,8 @@ export default function SvealandPage() {
 
             <h2 className="text-heading-xl text-slate-900">Län vi täcker i Svealand</h2>
             <ul>
-              <li>Dalarnas län</li>
-              <li>Värmlands län</li>
+              <li><Link href="/platser/skogsinventering-dalarna" className="text-forest-600 underline hover:text-forest-800">Dalarnas län</Link></li>
+              <li><Link href="/platser/skogsinventering-varmland" className="text-forest-600 underline hover:text-forest-800">Värmlands län</Link></li>
               <li>Örebro län</li>
               <li>Västmanlands län</li>
               <li>Uppsala län</li>

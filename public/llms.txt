@@ -42,5 +42,13 @@ TimberDrone arbetar med produktionsskog — beslutsunderlag för avverkning, sk�
 
 - [Tjänsteöversikt](https://www.timberdrone.se/tjanster)
 - [Regioner](https://www.timberdrone.se/platser)
+- [Skogsinventering i Norrbotten](https://www.timberdrone.se/platser/skogsinventering-norrbotten)
+- [Skogsinventering i Västerbotten](https://www.timberdrone.se/platser/skogsinventering-vasterbotten)
+- [Skogsinventering i Jämtland](https://www.timberdrone.se/platser/skogsinventering-jamtland)
+- [Skogsinventering i Dalarna](https://www.timberdrone.se/platser/skogsinventering-dalarna)
+- [Skogsinventering i Västernorrland](https://www.timberdrone.se/platser/skogsinventering-vasternorrland)
+- [Skogsinventering i Gävleborg](https://www.timberdrone.se/platser/skogsinventering-gavleborg)
+- [Skogsinventering i Värmland](https://www.timberdrone.se/platser/skogsinventering-varmland)
+- [Skogsinventering i Västra Götaland](https://www.timberdrone.se/platser/skogsinventering-vastra-gotaland)
 - [Om TimberDrone](https://www.timberdrone.se/om-oss)
 - [Begär offert](https://www.timberdrone.se/offert)

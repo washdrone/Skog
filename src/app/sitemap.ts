@@ -70,6 +70,11 @@ const PAGES = [
   '/platser/skogsinventering-dalarna',
   '/platser/skogsinventering-vasternorrland',
   '/platser/skogsinventering-jamtland',
+  '/platser/skogsinventering-norrbotten',
+  '/platser/skogsinventering-vasterbotten',
+  '/platser/skogsinventering-gavleborg',
+  '/platser/skogsinventering-varmland',
+  '/platser/skogsinventering-vastra-gotaland',
 
   // Juridiskt
   '/integritetspolicy',

@@ -96,7 +96,7 @@ export default function SmalandPage() {
               <li>Kronobergs län</li>
               <li>Kalmar län</li>
               <li>Östergötlands län</li>
-              <li>Västra Götalands län</li>
+              <li><Link href="/platser/skogsinventering-vastra-gotaland" className="text-forest-600 underline hover:text-forest-800">Västra Götalands län</Link></li>
               <li>Hallands län</li>
               <li>Skåne län</li>
               <li>Blekinge län</li>

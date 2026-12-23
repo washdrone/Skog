@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { SkogslanLinks } from '@/components/RegionLinks'
 import Image from 'next/image'
 import { buildMetadata } from '@/lib/seo/metadata'
 import { faqSchema } from '@/lib/seo/schema'
@@ -352,6 +353,7 @@ export default function HomePage() {
                 arbetar i olika delar av landet och vad som är typiskt för skogsbruket i
                 respektive region.
               </p>
+              <SkogslanLinks />
               <div className="mt-6">
                 <Link href="/platser" className="btn-ghost">
                   Se våra verksamhetsområden
