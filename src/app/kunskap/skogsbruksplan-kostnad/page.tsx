@@ -82,7 +82,7 @@ export default function SkogsbruksplanKostnadPage() {
 
       <section className="gradient-hero section-padding">
         <div className="container-page max-w-3xl">
-          <h1 className="text-display text-white sm:text-display-lg">Vad kostar en skogsbruksplan?</h1>
+          <h1 className="text-[2.5rem] font-bold leading-tight tracking-tight text-white font-display sm:text-display-lg">Vad kostar en skogsbruksplan?</h1>
           <p className="mt-5 text-lg text-white/60 leading-relaxed">Räkneexempel för 20, 50 och 100 hektar, och vad du kan göra gratis.</p>
           <p className="mt-4 text-sm font-mono text-white/40">Senast uppdaterad: {ARTICLE_DATES.modifiedDisplay}</p>
         </div>
