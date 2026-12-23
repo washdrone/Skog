@@ -77,10 +77,10 @@ direkta citerbara svar i första stycket (AEO), interna länkar med beskrivande 
 
 | # | Fynd | Åtgärd |
 |---|---|---|
-| H1 | Telefonnummer saknades helt på sajten och i strukturerad data (låg som TODO). | **ÅTGÄRDAT.** Verifierat nummer (076-309 66 96, ägaren 2026-06-11) i `business-data.ts`, Organization-schemat, footer, om-oss och offertsidan. Juridiska bolagsuppgifter utelämnas medvetet — ägarens beslut: TimberDrone profileras som fristående varumärke. |
+| H1 | Telefonnummer saknades helt på sajten och i strukturerad data (låg som TODO). | **ÅTGÄRDAT.** Verifierat nummer (borttaget 2026-12-23 på ägarens beslut) i `business-data.ts`, Organization-schemat, footer, om-oss och offertsidan. Juridiska bolagsuppgifter utelämnas medvetet — ägarens beslut: TimberDrone profileras som fristående varumärke. |
 | H2 | Ingen sammanhängande JSON-LD-graf: Organization fanns bara på `/` och `/om-oss`; `Service.provider` och `WebSite.publisher` duplicerade organisationsdata istället för att referera. | **ÅTGÄRDAT.** `Organization` (`@id: …/#organization`) och `WebSite` (`@id: …/#website`) emitteras nu globalt i `layout.tsx`; `Service.provider`, `Article.author/publisher` och `WebSite.publisher` refererar via `@id`. Dubbletter borttagna från `/` och `/om-oss`. |
 | H3 | **`llms.txt` saknades.** | **ÅTGÄRDAT.** `public/llms.txt` skapad: vad TimberDrone är och inte är, tjänster, kontakt, nyckelsidor. |
-| H4 | Synliga kontaktvägar var ofullständiga: ingen telefon i footer, om-oss eller offert. | **ÅTGÄRDAT.** Telefon tillagd i footer, om-oss och offertsidans Direktkontakt — tecken-identisk med JSON-LD ("076-309 66 96"). Juridiska uppgifter (bolagsnamn/org.nr/adress) visas inte, enligt ägarens beslut. |
+| H4 | Synliga kontaktvägar var ofullständiga: ingen telefon i footer, om-oss eller offert. | **ÅTGÄRDAT.** Telefon tillagd i footer, om-oss och offertsidans Direktkontakt — tecken-identisk med JSON-LD. Juridiska uppgifter (bolagsnamn/org.nr/adress) visas inte, enligt ägarens beslut. |
 | H5 | `robots.txt` hade bara `User-Agent: *` — inget uttryckligt, medvetet beslut om AI-crawlers. | **ÅTGÄRDAT.** Explicita Allow-regler för Googlebot, Bingbot, GPTBot, ChatGPT-User, ClaudeBot, Claude-Web, anthropic-ai, PerplexityBot och Google-Extended (AEO-beslut: AI-crawlers tillåts). |
 | H6 | Kunskapsguiderna saknade `Article`-schema och synligt "Senast uppdaterad"-datum (E-E-A-T/AEO). | **ÅTGÄRDAT.** `articleSchema()` (datePublished/dateModified ur git-historik: publicerad 2026-03-05, uppdaterad 2026-06-02) + synlig datumrad i hero på alla 7 guider. Synligt datum och schema delar samma konstant. |
 
@@ -144,7 +144,7 @@ curl -s -o /dev/null -w "%{http_code}\n" https://www.timberdrone.se/finns-inte  
 curl -sI https://www.timberdrone.se/ | grep -i strict-transport-security         # HSTS
 
 # 4. Organization-schema med telefon på valfri sida
-curl -s https://www.timberdrone.se/om-oss | grep -o '076-309 66 96'
+# Telefonnummer borttaget 2026-12-23
 
 # 5. Redirects (stickprov ur next.config.js)
 curl -s -o /dev/null -w "%{http_code} %{redirect_url}\n" https://www.timberdrone.se/tjanster/barkborre-detektering

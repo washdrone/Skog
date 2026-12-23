@@ -25,8 +25,8 @@ export const COMPANY = {
   logoPath: '/timberdrone-logo.png',
   email: 'info@timberdrone.se',
 
-  /* Verifierad av ägaren 2026-06-11 (CONTENT-VERIFICATION D2) */
-  phone: '076-309 66 96' as string | undefined,
+  /* Ägarens beslut 2026-12-23: inget telefonnummer på sajten (CONTENT-VERIFICATION D2) */
+  phone: undefined as string | undefined,
   address: undefined as
     | { street: string; postalCode: string; city: string; country: string }
     | undefined,
