@@ -6,9 +6,9 @@ import CTABand from '@/components/CTABand'
 import Link from 'next/link'
 
 export const metadata = createMetadata({
-  title: 'Drönartjänster för skogsfastighetsköpare',
+  title: 'Kontrollera virkesförrådet före skogsköp',
   description:
-    'Verifiera virkesvolymer, skogens hälsa och beståndsgränser inför köp eller försäljning av skogsfastighet. Oberoende drönardata för due diligence.',
+    'Ska du köpa skogsfastighet? Kontrollera virkesförråd, beståndsgränser och synliga skador innan du lägger bud. Aktuell karta att jämföra med skogsbruksplanen.',
   path: '/for/fastighet',
 })
 
@@ -69,10 +69,10 @@ export default function FastighetPage() {
           <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-forest-500/5 blur-[100px]" />
           <div className="container-page relative max-w-3xl mx-auto text-center">
             <h1 className="text-display text-white sm:text-display-lg">
-              Drönartjänster för skogsfastighetsköpare
+              Kontrollera virkesförrådet före skogsköp
             </h1>
             <p className="mt-5 mx-auto max-w-2xl text-lg leading-relaxed text-white/60">
-              Komplettera bedömningen av virkesförråd, beståndsgränser och synliga skador inför ett fastighetsbeslut. TimberDrone levererar oberoende drönardata som ger dig ett tryggt beslutsunderlag vid köp eller försäljning av skogsfastighet.
+              Stämmer skogsbruksplanen med verkligheten? Vi kartlägger skogen från luften och visar avverkade ytor, luckor, höjder och synliga skador, så att du kan jämföra innan du lägger bud.
             </p>
             <div className="mt-8">
               <Link href="/offert" className="btn-primary">
@@ -91,7 +91,19 @@ export default function FastighetPage() {
               Att köpa en skogsfastighet är en betydande investering. Priset baseras till stor del på det uppskattade virkesförrådet, markens bonitet och skogens kondition — uppgifter som ofta kommer från skogsbruksplaner som kan vara flera år gamla. Med drönarbaserad kartläggning får du en aktuell och oberoende bild av fastigheten innan du fattar beslut.
             </p>
 
-            <h2>Due diligence med drönardata</h2>
+            <h2>Så kontrollerar du virkesförrådet</h2>
+            <ol>
+              <li>Kontrollera vilket år planens siffror kommer från och om de är framskrivna.</li>
+              <li>Jämför planen med Skogsstyrelsens kostnadsfria kartor över volym och höjd.</li>
+              <li>Kontrollera om något har avverkats, blåst ner eller skadats sedan dess.</li>
+              <li>Mät stickprov i de bestånd som är värda mest.</li>
+            </ol>
+            <p>
+              En flygning svarar på punkt tre och visar vilka bestånd som bör mätas på marken. Läs mer om{' '}
+              <Link href="/kunskap/virkesforrad" className="text-forest-600 underline hover:text-forest-800">hur du räknar ut virkesförråd</Link> och vad som är normalt i olika delar av landet.
+            </p>
+
+            <h2>Jämför planen med verkligheten</h2>
             <p>
               Traditionell due diligence vid skogsfastighetsköp förlitar sig ofta på äldre fältdata och subjektiva bedömningar. En drönarflygning ger dig högupplösta ortofoton och georefererade kartlager som visar fastighetens faktiska status. Du kan identifiera avvikelser mellan skogsbruksplanen och verkligheten — exempelvis bestånd som avverkats, skador som inte dokumenterats eller gränser som inte stämmer.
             </p>

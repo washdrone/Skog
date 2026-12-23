@@ -127,6 +127,22 @@ export default function PlantrakningPage() {
           <li>Samma hyggen kan följas upp över tid</li>
         </ul>
 
+        <h2>När behövs hjälpplantering?</h2>
+        <p>
+          Hjälpplantering betyder att nya plantor sätts där de första inte har överlevt. Skogsstyrelsens{' '}
+          <a href="https://skogsstyrelsen.se/link/c2bfb062fc514f7984dca1ea5c030ff6.aspx" className="text-forest-600 underline hover:text-forest-800">handbok för återväxt</a> anger lägsta antal huvudplantor per hektar för plantor upp till
+          1,3 meter:
+        </p>
+        <ul>
+          <li><strong>1 500 per hektar</strong> där ståndortsindex är över 18</li>
+          <li><strong>1 000 per hektar</strong> där ståndortsindex är 18 eller lägre</li>
+        </ul>
+        <p>
+          Räkna även hur plantorna är fördelade. Ett hygge kan ha tillräckligt många plantor i snitt och
+          ändå ha stora luckor. Kartan visar var luckorna ligger, så att du kan kontrollera dem på plats och
+          plantera bara där det behövs. Se <Link href="/kunskap/sasongsguide-skogsinventering" className="text-forest-600 underline hover:text-forest-800">när på året räkningen passar bäst</Link>.
+        </p>
+
         <DeliveryImage kind="plantrakning" />
 
         <h2>Leveranser</h2>

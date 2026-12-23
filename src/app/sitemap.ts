@@ -45,6 +45,8 @@ const PAGES = [
   // Kunskap
   '/kunskap',
   '/kunskap/skogsinventering-kostnad',
+  '/kunskap/skogsbruksplan-kostnad',
+  '/kunskap/virkesforrad',
   '/kunskap/barkborre-tidigt',
   '/kunskap/stormskada-checklista',
   '/kunskap/dronare-vs-satellitdata',

@@ -6,9 +6,9 @@ import CTABand from '@/components/CTABand'
 import Link from 'next/link'
 
 export const metadata = createMetadata({
-  title: 'Vad kostar skogsinventering med drönare?',
+  title: 'Vad kostar skogsinventering? Priser per areal',
   description:
-    'Kostnaden för drönarbaserad skogsinventering beror på areal, terräng och analystyp. Prisfaktorer, jämförelse med fältinventering och ROI.',
+    'Skogsinventering kostar från 11 900 kr för upp till 50 hektar, exklusive moms och resa. Se pris per areal, vad som ingår och vad som påverkar priset.',
   path: '/kunskap/skogsinventering-kostnad',
 })
 
@@ -22,15 +22,20 @@ export const metadata = createMetadata({
  */
 const ARTICLE_DATES = {
   published: '2026-03-05',
-  modified: '2026-07-31',
-  modifiedDisplay: '31 juli 2026',
+  modified: '2026-12-23',
+  modifiedDisplay: '23 december 2026',
 }
 
 const faqItems = [
   {
-    question: 'Vad kostar en typisk drönarflygning för skogsinventering?',
+    question: 'Vad kostar skogsinventering med drönare?',
     answer:
-      'Priset varierar beroende på areal, terräng och analystyp. En grundläggande RGB-kartläggning av 50–100 hektar kostar vanligtvis mindre än en traditionell fältinventering av samma område. Kontakta oss för en offert baserad på ert specifika uppdrag.',
+      'Från 11 900 kr för upp till 50 hektar och från 16 900 kr för upp till 100 hektar, exklusive moms och resa. I priset ingår flygning, ortofoto, skadekarta och en kort rapport. Större ytor, LiDAR och multispektral flygning offereras.',
+  },
+  {
+    question: 'Vad kostar det per hektar?',
+    answer:
+      'Vid 50 hektar motsvarar från-priset 238 kr per hektar och vid 100 hektar 169 kr per hektar, exklusive moms och resa. Priset per hektar sjunker med arealen, eftersom planering och uppställning kostar ungefär lika mycket oavsett yta.',
   },
   {
     question: 'Varför varierar priset så mycket mellan olika uppdrag?',
@@ -101,9 +106,9 @@ export default function SkogsinventeringKostnadPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             articleSchema({
-              headline: 'Vad kostar skogsinventering med drönare?',
+              headline: 'Vad kostar skogsinventering?',
               description:
-                'Kostnaden för drönarbaserad skogsinventering beror på areal, terräng och analystyp. Prisfaktorer, jämförelse med fältinventering och ROI.',
+                'Skogsinventering kostar från 11 900 kr för upp till 50 hektar, exklusive moms och resa. Se pris per areal, vad som ingår och vad som påverkar priset.',
               url: '/kunskap/skogsinventering-kostnad',
               datePublished: ARTICLE_DATES.published,
               dateModified: ARTICLE_DATES.modified,
@@ -122,10 +127,10 @@ export default function SkogsinventeringKostnadPage() {
       <section className="gradient-hero section-padding">
         <div className="container-page max-w-3xl">
           <h1 className="text-display text-white sm:text-display-lg">
-            Vad kostar skogsinventering med drönare?
+            Vad kostar skogsinventering?
           </h1>
           <p className="mt-5 text-lg text-white/60 leading-relaxed">
-            Prisfaktorer, jämförelse med traditionella metoder och avkastningsperspektiv.
+            Pris per areal, vad som ingår och vad som gör uppdraget dyrare eller billigare.
           </p>
           <p className="mt-4 text-sm font-mono text-white/40">Senast uppdaterad: {ARTICLE_DATES.modifiedDisplay}</p>
         </div>
@@ -133,13 +138,49 @@ export default function SkogsinventeringKostnadPage() {
 
       <article className="section-padding bg-white">
         <div className="container-page max-w-3xl prose-forest">
+          {/* Från-priser: ägarens villkor 2026-12-23, minst tre källor bakom varje pris (CONTENT-VERIFICATION A7) */}
           <p>
-            Kostnaden för skogsinventering med drönare beror på areal, terräng och analystyp.
-            Det finns inget standardpris per hektar, eftersom varje uppdrag har unika
-            förutsättningar. En grundläggande kartläggning för arealmätning och ortofoto
-            kostar mindre än mer avancerade analyspaket, och drönare blir generellt mer
-            kostnadseffektivt ju större areal som kartläggs — mobiliserings- och
-            uppställningskostnaden fördelas då på fler hektar.
+            En skogsinventering kostar från 11 900 kr för upp till 50 hektar och från
+            16 900 kr för upp till 100 hektar, exklusive moms och resa. I priset ingår
+            flygning, ortofoto, skadekarta och en kort rapport. Slutpriset beror på areal,
+            avstånd och vilka mätvärden du behöver.
+          </p>
+
+          <h2>Pris per areal</h2>
+          <table className="w-full text-sm border-collapse my-6">
+            <thead>
+              <tr className="border-b-2 border-slate-200">
+                <th className="py-3 pr-4 text-left font-semibold text-slate-900">Areal</th>
+                <th className="py-3 pr-4 text-left font-semibold text-slate-900">Pris exkl. moms och resa</th>
+                <th className="py-3 text-left font-semibold text-slate-900">Ingår</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="py-3 pr-4 font-semibold text-forest-700">Upp till 50 hektar</td>
+                <td className="py-3 pr-4 text-slate-600">Från 11 900 kr</td>
+                <td className="py-3 text-slate-600">Flygning, ortofoto, skadekarta och kort rapport</td>
+              </tr>
+              <tr>
+                <td className="py-3 pr-4 font-semibold text-forest-700">Upp till 100 hektar</td>
+                <td className="py-3 pr-4 text-slate-600">Från 16 900 kr</td>
+                <td className="py-3 text-slate-600">Flygning, ortofoto, skadekarta och kort rapport</td>
+              </tr>
+              <tr>
+                <td className="py-3 pr-4 font-semibold text-forest-700">Över 100 hektar</td>
+                <td className="py-3 pr-4 text-slate-600">Offert</td>
+                <td className="py-3 text-slate-600">Omfattningen bestäms tillsammans med dig</td>
+              </tr>
+              <tr>
+                <td className="py-3 pr-4 font-semibold text-forest-700">Volym, höjd per träd, LiDAR eller multispektral flygning</td>
+                <td className="py-3 pr-4 text-slate-600">Offert</td>
+                <td className="py-3 text-slate-600">Tillägg till kartläggningen</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+            Söker du en färdig plan för skogen? Läs <Link href="/kunskap/skogsbruksplan-kostnad" className="text-forest-600 underline hover:text-forest-800">vad en skogsbruksplan kostar</Link>.
+            Vill du först veta hur mycket skog du har? Läs om <Link href="/kunskap/virkesforrad" className="text-forest-600 underline hover:text-forest-800">virkesförråd</Link>.
           </p>
 
           <h2>Faktorer som påverkar priset</h2>
@@ -297,7 +338,7 @@ export default function SkogsinventeringKostnadPage() {
 
           <h2>Så får du en prisindikation</h2>
           <p>
-            Varje uppdrag är unikt, så vi ger alltid en individuell offert. Berätta om areal,
+            Från-priserna gäller ett normalt uppdrag. Exakt pris får du i offerten. Berätta om areal,
             syfte och önskade leveranser så återkommer vi med en prisindikation. Grundläggande
             information vi behöver: fastighetsbeteckning eller koordinater, ungefärlig areal
             och vilken typ av analys ni är intresserade av.

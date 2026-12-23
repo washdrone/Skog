@@ -13,21 +13,33 @@ export const metadata = createMetadata({
 const articles = [
   {
     href: '/kunskap/skogsinventering-kostnad',
-    title: 'Vad kostar skogsinventering med drönare?',
+    title: 'Vad kostar skogsinventering?',
     description:
-      'Prisfaktorer, jämförelse med traditionella metoder och avkastningsperspektiv.',
+      'Pris per areal, vad som ingår och vad som påverkar priset.',
+  },
+  {
+    href: '/kunskap/skogsbruksplan-kostnad',
+    title: 'Vad kostar en skogsbruksplan?',
+    description:
+      'Räkneexempel för 20, 50 och 100 hektar, och vad du kan göra gratis.',
+  },
+  {
+    href: '/kunskap/virkesforrad',
+    title: 'Virkesförråd: så räknar du ut hur mycket du har',
+    description:
+      'Tre sätt att mäta, ett räkneexempel och vad som är normalt i din del av landet.',
   },
   {
     href: '/kunskap/barkborre-tidigt',
-    title: 'Upptäck barkborre tidigt med drönare',
+    title: 'Granbarkborre: tecken på angrepp och kontroll',
     description:
-      'Hur återkommande drönarflygningar hjälper dig hitta granbarkborreangrepp i tid.',
+      'Så känner du igen ett angrepp, och vad en flygning kan och inte kan visa.',
   },
   {
     href: '/kunskap/stormskada-checklista',
-    title: 'Checklista efter stormskada i skog',
+    title: 'Stormfälld skog: checklista för skogsägare',
     description:
-      'Steg-för-steg-guide: vad du ska göra efter stormskada — dokumentation, försäkring och åtgärd.',
+      'Säkerhet, försäkring, dokumentation och när virket måste ut ur skogen.',
   },
   {
     href: '/kunskap/dronare-vs-satellitdata',

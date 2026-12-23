@@ -5,8 +5,8 @@ import FAQ from '@/components/FAQ'
 import Link from 'next/link'
 
 export const metadata = createMetadata({
-  title: 'Drönarunderlag för skogsbruksplan',
-  description: 'Aktuella kartor, höjdmodeller och beståndsunderlag för skogsbruksplanering. Läs om leveranser och hur de kompletterar planarbetet. Begär offert.',
+  title: 'Underlag till skogsbruksplan: kartor och data',
+  description: 'Ny skogsbruksplan på gång? Vi tar fram aktuella kartor, höjddata och förslag på beståndsgränser som planläggaren arbetar vidare med. Begär offert på underlag.',
   path: '/tjanster/skogsbruksplan-underlag',
 })
 
@@ -89,8 +89,8 @@ export default function SkogsbruksplanUnderlagPage() {
         serviceId="skogsbruksplan-underlag"
         breadcrumbLabel="Skogsbruksplan-underlag"
         breadcrumbParent={{ label: 'Tjänster', href: '/tjanster' }}
-        headline="Drönarunderlag för skogsbruksplanering"
-        intro="Ge planläggaren aktuella kartor och skogliga data att arbeta vidare med. TimberDrone tar fram drönarbaserade underlag för beståndsavgränsning, höjdanalys och dokumentation. Leveransen kompletterar planläggarens bedömningar och fältarbete."
+        headline="Underlag till skogsbruksplan: kartor och data"
+        intro="Ska du göra en ny skogsbruksplan eller uppdatera den gamla? Vi tar fram aktuella kartor, höjddata och förslag på beståndsgränser. Planläggaren använder dem i sin bedömning och gör fältarbetet. Vi levererar underlaget, inte den färdiga planen."
         relatedLinks={[
           { label: 'Beståndsinventering', href: '/tjanster/bestandsinventering' },
           { label: 'Skogsinventering', href: '/tjanster/skogsinventering' },
@@ -104,6 +104,10 @@ export default function SkogsbruksplanUnderlagPage() {
           10 åren. Traditionellt bygger planen på fältinventering med stickprov. Drönardata
           kompletterar och förstärker detta arbete genom att leverera heltäckande kartlager
           som ger planeraren en detaljerad, aktuell och objektiv bild av skogen innan fältbesök.
+        </p>
+
+        <p>
+          Vill du veta vad själva planen kostar? Läs <Link href="/kunskap/skogsbruksplan-kostnad" className="text-forest-600 underline hover:text-forest-800">vad en skogsbruksplan kostar</Link> för 20, 50 och 100 hektar.
         </p>
 
         <h2>Datalager som stödjer planarbetet</h2>

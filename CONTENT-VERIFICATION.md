@@ -19,6 +19,8 @@
 | A4 | "Ombokning utan extra kostnad" (vid dåligt väder) | FAQ | EJ VERIFIERAD | | |
 | A5 | "Kostnadsfri prisuppskattning/offert" | FAQ, offertsidan | VERIFIERAD | Ägaren (chat) | 2026-08-03 |
 | A6 | "Hela Sverige" (geografisk täckning) | Startsida meta, målgrupper, CTABand, footer, FAQ, kontaktsida, FeatureShowcase | VERIFIERAD — rikstäckande | Ägaren | 2026-06-11 |
+| A7 | Från-pris 11 900 kr (upp till 50 ha) och 16 900 kr (upp till 100 ha), exkl. moms och resa | Kostnadssidan, skogsägarsidan, llms.txt | GODKÄNT MED VILLKOR — minst tre källor bakom varje från-pris (jämförelsen finns i planen, inte i repot) | Ägaren (chat) | 2026-12-23 |
+| A8 | Skogsbruksplan 120–180 kr/ha + cirka 4 000 kr i start, räkneexempel | Skogsbruksplan-kostnad | KONTROLLERAD mot tre leverantörers öppna prissidor | Webb | 2026-12-23 |
 
 ### Om ett affärslöfte inte stämmer:
 - Ändra till korrekt formulering på ALLA ställen (se kolumn "Var det används")
@@ -100,6 +102,7 @@
 |---|-----------|-----------------|--------|---------------|-------|
 | F1 | Drönare: DJI Matrice 400 och DJI Matrice 4E | om-oss, llms.txt | VERIFIERAD | Ägaren (chat) | 2026-08-03 |
 | F2 | Ingen kameramodell/sensormodell nämns | Multispektral-, ortofoto-, LiDAR-sidor | SAKNAS | | |
+| F8 | Multispektral kamera finns | Barkborre, skogsskadeinventering, kostnad, llms.txt | VERIFIERAD att den finns. Modell och våglängder SAKNAS, därför inget löfte om tidig upptäckt | Ägaren (chat) | 2026-12-23 |
 | F3 | "5-bands multispektral sensor" med specifika våglängder (~475, ~560, ~668, ~717, ~842 nm) | Multispektralanalys, vegetationsanalys | EJ VERIFIERAD — verkar vara MicaSense men aldrig namngivet | | |
 | F4 | "DLS" (Downwelling Light Sensor) nämns | Vegetationsanalys, uppföljning-sidor | EJ VERIFIERAD — sensortyp/modell ej specificerad | | |
 | F5 | RTK-kapacitet | om-oss, skogsinventering | VERIFIERAD — RTK bekräftad (specifikt GNSS-system ej namngivet) | Ägaren (chat) | 2026-08-03 |

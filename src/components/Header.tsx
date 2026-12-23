@@ -16,9 +16,11 @@ const SERVICE_ITEMS = [
 ]
 
 const KUNSKAP_ITEMS = [
-  { label: 'Barkborre — tidig upptäckt', href: '/kunskap/barkborre-tidigt' },
-  { label: 'Stormskada — checklista', href: '/kunskap/stormskada-checklista' },
-  { label: 'Vad kostar det?', href: '/kunskap/skogsinventering-kostnad' },
+  { label: 'Granbarkborre — tecken', href: '/kunskap/barkborre-tidigt' },
+  { label: 'Stormfälld skog — checklista', href: '/kunskap/stormskada-checklista' },
+  { label: 'Skogsinventering — pris', href: '/kunskap/skogsinventering-kostnad' },
+  { label: 'Skogsbruksplan — pris', href: '/kunskap/skogsbruksplan-kostnad' },
+  { label: 'Virkesförråd', href: '/kunskap/virkesforrad' },
   { label: 'Säsongsguide', href: '/kunskap/sasongsguide-skogsinventering' },
   { label: 'Drönare vs satellitdata', href: '/kunskap/dronare-vs-satellitdata' },
   { label: 'Alla artiklar →', href: '/kunskap' },
