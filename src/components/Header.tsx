@@ -20,6 +20,7 @@ const KUNSKAP_ITEMS = [
   { label: 'Stormfälld skog — checklista', href: '/kunskap/stormskada-checklista' },
   { label: 'Skogsinventering — pris', href: '/kunskap/skogsinventering-kostnad' },
   { label: 'Skogsbruksplan — pris', href: '/kunskap/skogsbruksplan-kostnad' },
+  { label: 'Köpa skog: pris och checklista', href: '/kunskap/kopa-skog' },
   { label: 'Virkesförråd', href: '/kunskap/virkesforrad' },
   { label: 'Säsongsguide', href: '/kunskap/sasongsguide-skogsinventering' },
   { label: 'Drönare vs satellitdata', href: '/kunskap/dronare-vs-satellitdata' },

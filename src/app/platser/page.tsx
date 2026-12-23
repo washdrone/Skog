@@ -24,6 +24,19 @@ const LAN = [
   { name: 'Gävleborg', slug: 'gavleborg', areal: '1 469 000', enskilda: '43 %', volym: '149' },
   { name: 'Värmland', slug: 'varmland', areal: '1 305 000', enskilda: '59 %', volym: '166' },
   { name: 'Västra Götaland', slug: 'vastra-gotaland', areal: '1 263 000', enskilda: '82 %', volym: '184' },
+  { name: 'Kalmar', slug: 'kalmar', areal: '703 000', enskilda: '81 %', volym: '172' },
+  { name: 'Jönköping', slug: 'jonkoping', areal: '686 000', enskilda: '79 %', volym: '182' },
+  { name: 'Kronoberg', slug: 'kronoberg', areal: '635 000', enskilda: '80 %', volym: '153' },
+  { name: 'Östergötland', slug: 'ostergotland', areal: '605 000', enskilda: '58 %', volym: '175' },
+  { name: 'Örebro', slug: 'orebro', areal: '589 000', enskilda: '49 %', volym: '170' },
+  { name: 'Uppsala', slug: 'uppsala', areal: '491 000', enskilda: '45 %', volym: '174' },
+  { name: 'Skåne', slug: 'skane', areal: '406 000', enskilda: '76 %', volym: '197' },
+  { name: 'Södermanland', slug: 'sodermanland', areal: '326 000', enskilda: '64 %', volym: '157' },
+  { name: 'Västmanland', slug: 'vastmanland', areal: '302 000', enskilda: '53 %', volym: '159' },
+  { name: 'Stockholm', slug: 'stockholm', areal: '292 000', enskilda: '57 %', volym: '185' },
+  { name: 'Halland', slug: 'halland', areal: '287 000', enskilda: '87 %', volym: '187' },
+  { name: 'Blekinge', slug: 'blekinge', areal: '179 000', enskilda: '89 %', volym: '190' },
+  { name: 'Gotland', slug: 'gotland', areal: '115 000', enskilda: '82 %', volym: '128' },
 ]
 
 const REGIONS = [
@@ -44,12 +57,6 @@ const REGIONS = [
     href: '/platser/skogsinventering-smaland',
     counties: 'Jönköping, Kronoberg, Kalmar samt övriga Götaland',
     description: 'Mest virke per hektar i landet, och de flesta äger skogen privat.',
-  },
-  {
-    name: 'Stockholm & Uppsala',
-    href: '/platser/skogsinventering-stockholm',
-    counties: 'Stockholms län, Uppsala län',
-    description: 'Tätortsnära skog, kommunal mark och mindre fastigheter.',
   },
 ]
 
@@ -84,9 +91,9 @@ export default function PlatserPage() {
 
       <section className="section-padding">
         <div className="container-page max-w-4xl mx-auto">
-          <h2 className="text-heading-xl text-slate-900">Åtta län har tre fjärdedelar av skogen</h2>
+          <h2 className="text-heading-xl text-slate-900">Så mycket skog finns i ditt län</h2>
           <p className="mt-4 text-slate-600">
-            Tabellen visar länen med mest produktiv skogsmark. Virkesförrådet är ett snitt för all skog, från
+            Alla 21 län, från mest till minst skog. De åtta första har tre fjärdedelar av landets produktiva skogsmark. Virkesförrådet är ett snitt för all skog, från
             nyplanterat till gammalt.
           </p>
           <div className="mt-6 overflow-x-auto">
@@ -131,11 +138,11 @@ export default function PlatserPage() {
             <span className="badge">Regioner</span>
             <h2 className="mt-4 text-heading-xl text-slate-900 sm:text-display">Landsdelar</h2>
             <p className="mx-auto mt-4 max-w-2xl text-slate-500">
-              Finns inte ditt län i tabellen? Vi tar uppdrag i hela landet. Börja med din landsdel.
+              Vi tar uppdrag i hela landet. Har du skog i flera län kan du börja med landsdelen.
             </p>
           </div>
 
-          <div className="mt-14 grid gap-6 lg:grid-cols-4">
+          <div className="mt-14 grid gap-6 lg:grid-cols-3">
             {REGIONS.map((region) => (
               <Link
                 key={region.href}

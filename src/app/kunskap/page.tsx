@@ -24,6 +24,12 @@ const articles = [
       'Räkneexempel för 20, 50 och 100 hektar, och vad du kan göra gratis.',
   },
   {
+    href: '/kunskap/kopa-skog',
+    title: 'Köpa skog: pris per hektar och checklista',
+    description:
+      'Vad skogen kostar i olika delar av landet och vad du bör kontrollera före budet.',
+  },
+  {
     href: '/kunskap/virkesforrad',
     title: 'Virkesförråd: så räknar du ut hur mycket du har',
     description:

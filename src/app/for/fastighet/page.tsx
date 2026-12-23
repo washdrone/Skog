@@ -100,7 +100,7 @@ export default function FastighetPage() {
             </ol>
             <p>
               En flygning svarar på punkt tre och visar vilka bestånd som bör mätas på marken. Läs mer om{' '}
-              <Link href="/kunskap/virkesforrad" className="text-forest-600 underline hover:text-forest-800">hur du räknar ut virkesförråd</Link> och vad som är normalt i olika delar av landet.
+              <Link href="/kunskap/virkesforrad" className="text-forest-600 underline hover:text-forest-800">hur du räknar ut virkesförråd</Link> och vad som är normalt i olika delar av landet. I guiden om att <Link href="/kunskap/kopa-skog" className="text-forest-600 underline hover:text-forest-800">köpa skog</Link> finns priser per hektar och en komplett checklista.
             </p>
 
             <h2>Jämför planen med verkligheten</h2>

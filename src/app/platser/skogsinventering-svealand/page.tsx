@@ -94,11 +94,11 @@ export default function SvealandPage() {
             <ul>
               <li><Link href="/platser/skogsinventering-dalarna" className="text-forest-600 underline hover:text-forest-800">Dalarnas län</Link></li>
               <li><Link href="/platser/skogsinventering-varmland" className="text-forest-600 underline hover:text-forest-800">Värmlands län</Link></li>
-              <li>Örebro län</li>
-              <li>Västmanlands län</li>
-              <li>Uppsala län</li>
-              <li>Södermanlands län</li>
-              <li>Stockholms län</li>
+              <li><Link href="/platser/skogsinventering-orebro" className="text-forest-600 underline hover:text-forest-800">Örebro län</Link></li>
+              <li><Link href="/platser/skogsinventering-vastmanland" className="text-forest-600 underline hover:text-forest-800">Västmanlands län</Link></li>
+              <li><Link href="/platser/skogsinventering-uppsala" className="text-forest-600 underline hover:text-forest-800">Uppsala län</Link></li>
+              <li><Link href="/platser/skogsinventering-sodermanland" className="text-forest-600 underline hover:text-forest-800">Södermanlands län</Link></li>
+              <li><Link href="/platser/skogsinventering-stockholm" className="text-forest-600 underline hover:text-forest-800">Stockholms län</Link></li>
             </ul>
           </div>
         </div>

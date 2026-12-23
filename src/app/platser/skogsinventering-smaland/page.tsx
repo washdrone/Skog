@@ -92,15 +92,15 @@ export default function SmalandPage() {
 
             <h2 className="text-heading-xl text-slate-900">Län vi täcker</h2>
             <ul>
-              <li>Jönköpings län</li>
-              <li>Kronobergs län</li>
-              <li>Kalmar län</li>
-              <li>Östergötlands län</li>
+              <li><Link href="/platser/skogsinventering-jonkoping" className="text-forest-600 underline hover:text-forest-800">Jönköpings län</Link></li>
+              <li><Link href="/platser/skogsinventering-kronoberg" className="text-forest-600 underline hover:text-forest-800">Kronobergs län</Link></li>
+              <li><Link href="/platser/skogsinventering-kalmar" className="text-forest-600 underline hover:text-forest-800">Kalmar län</Link></li>
+              <li><Link href="/platser/skogsinventering-ostergotland" className="text-forest-600 underline hover:text-forest-800">Östergötlands län</Link></li>
               <li><Link href="/platser/skogsinventering-vastra-gotaland" className="text-forest-600 underline hover:text-forest-800">Västra Götalands län</Link></li>
-              <li>Hallands län</li>
-              <li>Skåne län</li>
-              <li>Blekinge län</li>
-              <li>Gotlands län</li>
+              <li><Link href="/platser/skogsinventering-halland" className="text-forest-600 underline hover:text-forest-800">Hallands län</Link></li>
+              <li><Link href="/platser/skogsinventering-skane" className="text-forest-600 underline hover:text-forest-800">Skåne län</Link></li>
+              <li><Link href="/platser/skogsinventering-blekinge" className="text-forest-600 underline hover:text-forest-800">Blekinge län</Link></li>
+              <li><Link href="/platser/skogsinventering-gotland" className="text-forest-600 underline hover:text-forest-800">Gotlands län</Link></li>
             </ul>
           </div>
         </div>

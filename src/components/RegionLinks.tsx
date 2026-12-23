@@ -3,9 +3,8 @@ import Link from 'next/link'
 /**
  * Hierarkisk länkning mellan platssidorna.
  *
- * Jämtland och Västernorrland ligger geografiskt inuti Norrland, Dalarna och
- * Stockholm/Uppsala inuti Svealand. Utan explicita länkar ser Google sju
- * fristående sidor som tävlar om samma sökordsmönster, och samtliga nås bara
+ * Alla 21 län har en egen sida under sin landsdel. Utan explicita länkar ser
+ * Google fristående sidor som tävlar om samma sökordsmönster, och samtliga nås bara
  * via /platser-hubben.
  *
  * Den här komponenten gör hierarkin explicit: varje sida länkar uppåt till sin
@@ -27,6 +26,18 @@ export type RegionKey =
   | 'gavleborg'
   | 'varmland'
   | 'vastra-gotaland'
+  | 'kalmar'
+  | 'jonkoping'
+  | 'kronoberg'
+  | 'ostergotland'
+  | 'orebro'
+  | 'vastmanland'
+  | 'uppsala'
+  | 'sodermanland'
+  | 'skane'
+  | 'halland'
+  | 'blekinge'
+  | 'gotland'
 
 interface RegionNode {
   label: string
@@ -49,13 +60,13 @@ export const REGIONS: Record<RegionKey, RegionNode> = {
   svealand: {
     label: 'Svealand',
     href: '/platser/skogsinventering-svealand',
-    children: ['dalarna', 'varmland', 'stockholm'],
+    children: ['dalarna', 'varmland', 'orebro', 'uppsala', 'sodermanland', 'vastmanland', 'stockholm'],
     siblings: ['norrland', 'smaland'],
   },
   smaland: {
     label: 'Småland & Götaland',
     href: '/platser/skogsinventering-smaland',
-    children: ['vastra-gotaland'],
+    children: ['vastra-gotaland', 'kalmar', 'jonkoping', 'kronoberg', 'ostergotland', 'skane', 'halland', 'blekinge', 'gotland'],
     siblings: ['svealand', 'norrland'],
   },
   jamtland: {
@@ -77,10 +88,10 @@ export const REGIONS: Record<RegionKey, RegionNode> = {
     siblings: ['gavleborg', 'varmland', 'jamtland'],
   },
   stockholm: {
-    label: 'Stockholm & Uppsala',
+    label: 'Stockholms län',
     href: '/platser/skogsinventering-stockholm',
     parent: 'svealand',
-    siblings: ['dalarna'],
+    siblings: ['uppsala', 'sodermanland', 'gotland'],
   },
   norrbotten: {
     label: 'Norrbotten',
@@ -104,13 +115,85 @@ export const REGIONS: Record<RegionKey, RegionNode> = {
     label: 'Värmland',
     href: '/platser/skogsinventering-varmland',
     parent: 'svealand',
-    siblings: ['dalarna', 'vastra-gotaland'],
+    siblings: ['dalarna', 'orebro', 'vastra-gotaland'],
   },
   'vastra-gotaland': {
     label: 'Västra Götaland',
     href: '/platser/skogsinventering-vastra-gotaland',
     parent: 'smaland',
-    siblings: ['varmland'],
+    siblings: ['varmland', 'jonkoping', 'halland', 'orebro'],
+  },
+  kalmar: {
+    label: 'Kalmar län',
+    href: '/platser/skogsinventering-kalmar',
+    parent: 'smaland',
+    siblings: ['kronoberg', 'jonkoping', 'ostergotland', 'blekinge'],
+  },
+  jonkoping: {
+    label: 'Jönköpings län',
+    href: '/platser/skogsinventering-jonkoping',
+    parent: 'smaland',
+    siblings: ['vastra-gotaland', 'ostergotland', 'kronoberg', 'kalmar'],
+  },
+  kronoberg: {
+    label: 'Kronoberg',
+    href: '/platser/skogsinventering-kronoberg',
+    parent: 'smaland',
+    siblings: ['jonkoping', 'kalmar', 'blekinge', 'halland'],
+  },
+  ostergotland: {
+    label: 'Östergötland',
+    href: '/platser/skogsinventering-ostergotland',
+    parent: 'smaland',
+    siblings: ['jonkoping', 'kalmar', 'orebro', 'sodermanland'],
+  },
+  orebro: {
+    label: 'Örebro län',
+    href: '/platser/skogsinventering-orebro',
+    parent: 'svealand',
+    siblings: ['varmland', 'vastmanland', 'vastra-gotaland', 'ostergotland'],
+  },
+  vastmanland: {
+    label: 'Västmanland',
+    href: '/platser/skogsinventering-vastmanland',
+    parent: 'svealand',
+    siblings: ['orebro', 'dalarna', 'uppsala', 'sodermanland'],
+  },
+  uppsala: {
+    label: 'Uppsala län',
+    href: '/platser/skogsinventering-uppsala',
+    parent: 'svealand',
+    siblings: ['stockholm', 'vastmanland', 'gavleborg'],
+  },
+  sodermanland: {
+    label: 'Södermanland',
+    href: '/platser/skogsinventering-sodermanland',
+    parent: 'svealand',
+    siblings: ['stockholm', 'ostergotland', 'orebro', 'vastmanland'],
+  },
+  skane: {
+    label: 'Skåne',
+    href: '/platser/skogsinventering-skane',
+    parent: 'smaland',
+    siblings: ['blekinge', 'halland', 'kronoberg'],
+  },
+  halland: {
+    label: 'Halland',
+    href: '/platser/skogsinventering-halland',
+    parent: 'smaland',
+    siblings: ['vastra-gotaland', 'skane', 'kronoberg'],
+  },
+  blekinge: {
+    label: 'Blekinge',
+    href: '/platser/skogsinventering-blekinge',
+    parent: 'smaland',
+    siblings: ['skane', 'kronoberg', 'kalmar'],
+  },
+  gotland: {
+    label: 'Gotland',
+    href: '/platser/skogsinventering-gotland',
+    parent: 'smaland',
+    siblings: ['kalmar', 'stockholm'],
   },
 }
 
