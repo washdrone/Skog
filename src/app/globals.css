@@ -86,8 +86,13 @@
     @apply mb-5 text-base leading-relaxed text-slate-600 font-body;
   }
 
-  .prose-forest ul {
+  .prose-forest ul,
+  .prose-forest ol {
     @apply mb-5 space-y-2 text-slate-600;
+  }
+
+  .prose-forest ol {
+    counter-reset: steg;
   }
 
   .prose-forest li {
@@ -97,6 +102,12 @@
   .prose-forest li::before {
     content: '';
     @apply absolute left-0 top-[0.6em] h-1.5 w-1.5 rounded-full bg-forest-400;
+  }
+
+  .prose-forest ol > li::before {
+    counter-increment: steg;
+    content: counter(steg) '.';
+    @apply top-0 h-auto w-auto rounded-none bg-transparent font-bold text-forest-700;
   }
 
   /* Structural panels for a technical feel */

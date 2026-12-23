@@ -4,13 +4,13 @@
 
 Kontakt: info@timberdrone.se.
 
-Utrustning: DJI Matrice 400 och DJI Matrice 4E med RTK-positionering, högupplöst RGB-kamera (typisk markupplösning 2–3 cm/pixel vid 80–120 m flyghöjd) och LiDAR-sensorn DJI Zenmuse L2 (upp till 5 returer per puls, 240 000 punkter/s, 4 cm vertikal noggrannhet vid 150 m enligt DJI:s specifikation). Bearbetning i Pix4D och Agisoft Metashape. Verksamheten bedrivs enligt EASA:s drönarregelverk och Transportstyrelsens föreskrifter.
+Utrustning: DJI Matrice 400 och DJI Matrice 4E med RTK-positionering, högupplöst RGB-kamera (typisk markupplösning 2–3 cm/pixel vid 80–120 m flyghöjd) och LiDAR-sensorn DJI Zenmuse L2 (upp till 5 returer per puls, 240 000 punkter/s, 4 cm vertikal noggrannhet vid 150 m enligt DJI:s specifikation). Multispektral kamera finns. Bearbetning i Pix4D och Agisoft Metashape. Verksamheten bedrivs enligt EASA:s drönarregelverk och Transportstyrelsens föreskrifter.
 
 TimberDrone arbetar med produktionsskog — beslutsunderlag för avverkning, skötsel och skadehantering. Sajten täcker inte ekologisk fjärranalys, ESG-rapportering eller karterings-/mättjänster utanför skogsbruket.
 
 ## Tjänster
 
-- [Skogsinventering med drönare](https://www.timberdrone.se/tjanster/skogsinventering): Heltäckande kartläggning av volym, stamantal, trädslag och beståndsgränser.
+- [Skogsinventering](https://www.timberdrone.se/tjanster/skogsinventering): Heltäckande kartläggning av volym, stamantal, trädslag och beståndsgränser.
 - [Trädhöjdsmätning](https://www.timberdrone.se/tjanster/tradhojdsmatning): Objektiv höjd- och tillväxtdata från kronhöjdsmodeller.
 - [Planträkning](https://www.timberdrone.se/tjanster/plantrakning): Kontroll av föryngring och plantöverlevnad efter plantering.
 - [Skogsskadeinventering](https://www.timberdrone.se/tjanster/skogsskadeinventering): Kartläggning av storm-, insekts- och torkskador, inklusive granbarkborre.
@@ -20,9 +20,11 @@ TimberDrone arbetar med produktionsskog — beslutsunderlag för avverkning, sk�
 
 ## Kunskap
 
-- [Vad kostar skogsinventering med drönare?](https://www.timberdrone.se/kunskap/skogsinventering-kostnad)
-- [Upptäck barkborre tidigt med drönare](https://www.timberdrone.se/kunskap/barkborre-tidigt)
-- [Checklista efter stormskada i skog](https://www.timberdrone.se/kunskap/stormskada-checklista)
+- [Vad kostar skogsinventering? Priser per areal](https://www.timberdrone.se/kunskap/skogsinventering-kostnad): Från 11 900 kr för upp till 50 hektar och från 16 900 kr för upp till 100 hektar, exklusive moms och resa.
+- [Vad kostar en skogsbruksplan?](https://www.timberdrone.se/kunskap/skogsbruksplan-kostnad)
+- [Virkesförråd: så räknar du ut hur mycket du har](https://www.timberdrone.se/kunskap/virkesforrad)
+- [Granbarkborre: tecken på angrepp och kontroll](https://www.timberdrone.se/kunskap/barkborre-tidigt)
+- [Stormfälld skog: checklista för skogsägare](https://www.timberdrone.se/kunskap/stormskada-checklista)
 - [Drönare vs satellitdata för skogsbruk](https://www.timberdrone.se/kunskap/dronare-vs-satellitdata)
 - [LiDAR vs fotogrammetri](https://www.timberdrone.se/kunskap/lidar-vs-dronare)
 - [Bästa tid för skogsinventering — säsongsguide](https://www.timberdrone.se/kunskap/sasongsguide-skogsinventering)
@@ -32,7 +34,7 @@ TimberDrone arbetar med produktionsskog — beslutsunderlag för avverkning, sk�
 
 - [För skogsägare](https://www.timberdrone.se/for/skogsagare)
 - [För skogsbolag och förvaltare](https://www.timberdrone.se/for/skogsbolag)
-- [För fastighetsägare](https://www.timberdrone.se/for/fastighet)
+- [För köpare av skogsfastighet](https://www.timberdrone.se/for/fastighet)
 - [För forskning](https://www.timberdrone.se/for/forskning)
 - [För kommuner](https://www.timberdrone.se/for/kommuner)
 

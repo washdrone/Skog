@@ -39,6 +39,11 @@ const HOME_FAQ_ITEMS = [
     answer: 'Drönare kan kartlägga granbarkborreangrepp där angreppen ger synliga förändringar i kronorna, till exempel missfärgade eller avbarrade träd. Genom regelbunden flygning kan nya angreppspunkter lokaliseras så att angripna träd kan tas ut i tid. Tidiga, ännu gröna angrepp är svårare att se och kräver ofta kompletterande kontroll på marken.',
   },
   {
+    question: 'Är det tillåtet att flyga drönare i naturreservat?',
+    answer:
+      'Det styrs av reservatets föreskrifter och varierar mellan reservat. Vi kontrollerar vad som gäller innan varje flygning.',
+  },
+  {
     question: 'Hur lång tid tar det att få sina data?',
     answer: 'Leveranstid beror på uppdragets omfattning och komplexitet. Kontakta oss för att diskutera er specifika tidsram.',
   },

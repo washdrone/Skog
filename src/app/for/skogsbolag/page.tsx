@@ -86,6 +86,33 @@ export default function SkogsbolagPage() {
               TimberDrone levererar drönarbaserad geodata anpassad för skogsbolagens krav på skalbarhet, standardisering och systemintegration. Vi förstår att ni behöver data som passar rakt in i era befintliga arbetsflöden — från avverkningsplanering och beståndsöversikt till uppföljning och miljöhänsyn.
             </p>
 
+            <h2>Bestäm det här innan ni beställer</h2>
+            <p>
+              Ett uppdrag blir lättare att jämföra och följa upp när ramarna är satta från början. De här
+              fem frågorna påverkar både pris och resultat:
+            </p>
+            <table className="w-full text-sm border-collapse my-6">
+              <thead>
+                <tr className="border-b-2 border-slate-200">
+                  <th className="py-3 pr-4 text-left font-semibold text-slate-900">Fråga</th>
+                  <th className="py-3 text-left font-semibold text-slate-900">Varför den spelar roll</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                <tr><td className="py-3 pr-4 font-medium text-slate-700">Vilket beslut ska underlaget stödja?</td><td className="py-3 text-slate-600">Gallring, slutavverkning, återväxt och skador kräver olika mätvärden</td></tr>
+                <tr><td className="py-3 pr-4 font-medium text-slate-700">Finns aktuella provytor?</td><td className="py-3 text-slate-600">Volym behöver stämmas av mot mätningar i fält</td></tr>
+                <tr><td className="py-3 pr-4 font-medium text-slate-700">Hur ligger trakterna?</td><td className="py-3 text-slate-600">Samlade trakter ger mindre resa och uppställning per hektar</td></tr>
+                <tr><td className="py-3 pr-4 font-medium text-slate-700">Vilket system ska ta emot data?</td><td className="py-3 text-slate-600">Attribut och namn stäms av före leverans, så att importen fungerar</td></tr>
+                <tr><td className="py-3 pr-4 font-medium text-slate-700">Ska samma yta flygas igen?</td><td className="py-3 text-slate-600">Årstid och flyghöjd bör då vara lika, annars går det inte att jämföra</td></tr>
+              </tbody>
+            </table>
+            <p>
+              Börja gärna med några trakter där ni redan har fältmätta värden. Då ser ni hur väl
+              kartorna stämmer med er egen mätning innan ni beställer mer. Se också{' '}
+              <Link href="/kunskap/skogsinventering-kostnad" className="text-forest-600 underline hover:text-forest-800">vad en inventering kostar</Link> och{' '}
+              <Link href="/kunskap/lidar-vs-dronare" className="text-forest-600 underline hover:text-forest-800">när LiDAR är bättre än vanliga bilder</Link>.
+            </p>
+
             <h2>Skalbar datainsamling över stora arealer</h2>
             <p>
               Vi hanterar flygningar från enstaka bestånd till tusentals hektar. Med effektiv flygplanering och modern drönarteknik samlar vi in data snabbt och kostnadseffektivt. Ramavtal med schemalagda flygningar ger er kontinuerlig tillgång till aktuella underlag utan att belasta den egna organisationen.

@@ -6,13 +6,18 @@ import FAQ from '@/components/FAQ'
 import Link from 'next/link'
 
 export const metadata = createMetadata({
-  title: 'Trädhöjdsmätning med drönare',
+  title: 'Mäta trädhöjd i hela beståndet',
   description:
-    'Trädhöjdsmätning med drönare ger objektiv höjd- och tillväxtdata för hela beståndet. Heltäckande höjdmodeller från luften — rikstäckande i hela Sverige.',
+    'Så mäter du höjden på ett träd själv, och så mäts höjden i ett helt bestånd från luften. Höjdkarta som underlag för volym, tillväxt och gallring i hela Sverige.',
   path: '/tjanster/tradhojdsmatning',
 })
 
 const FAQ_ITEMS = [
+  {
+    question: 'Hur mäter man höjden på ett träd?',
+    answer:
+      'Använd en höjdmätare, en mobilapp eller en pinne för enstaka träd. För ett helt bestånd går det att mäta från luften med drönare, som ger höjden över hela ytan.',
+  },
   {
     question: 'Hur noggrann är trädhöjdsmätning med drönare?',
     answer:
@@ -87,8 +92,8 @@ export default function TradhojdsmatningPage() {
         serviceId="tradhojdsmatning"
         breadcrumbLabel="Trädhöjdsmätning"
         breadcrumbParent={{ label: 'Tjänster', href: '/tjanster' }}
-        headline="Trädhöjdsmätning med drönare"
-        intro="Trädhöjdsmätning med drönare ger objektiv höjd- och tillväxtdata för hela beståndet — heltäckande höjdmodeller och höjd per träd som underlag för volym, bonitet och skötselbeslut. Rikstäckande i hela Sverige."
+        headline="Mäta trädhöjd i hela beståndet"
+        intro="Enstaka träd mäter du själv med höjdmätare, app eller pinne. Behöver du höjden i hela beståndet mäter vi den från luften med drönare. Du får en höjdkarta som underlag för volym, tillväxt och gallring. Vi arbetar i hela Sverige."
         relatedLinks={[
           { label: 'Skogsinventering', href: '/tjanster/skogsinventering' },
           { label: 'Beståndsinventering', href: '/tjanster/bestandsinventering' },
@@ -96,6 +101,21 @@ export default function TradhojdsmatningPage() {
           { label: 'Årsavtal', href: '/tjanster/arsavtal' },
         ]}
       >
+        <h2>Så mäter du höjden på ett träd själv</h2>
+        <ul>
+          <li>
+            <strong>Pinne</strong> — välj en pinne som är lika lång som avståndet från ögat till din
+            hand när armen är rak. Håll pinnen lodrätt och backa tills den täcker hela trädet. Då är
+            avståndet till trädet ungefär lika långt som trädet är högt. Det fungerar på plan mark.
+          </li>
+          <li><strong>App</strong> — mobilappar mäter höjden med kameran. Bra för några få träd</li>
+          <li><strong>Höjdmätare</strong> — det vanliga verktyget i skogsbruket när många provträd ska mätas</li>
+        </ul>
+        <p>
+          Höjden behövs när du ska <Link href="/kunskap/virkesforrad" className="text-forest-600 underline hover:text-forest-800">räkna ut virkesförrådet</Link>. Ska du veta
+          höjden i ett helt bestånd räcker några få träd sällan, eftersom de sällan är typiska för hela ytan.
+        </p>
+
         <h2>Vad är trädhöjdsmätning med drönare?</h2>
         <p>
           Trädhöjdsmätning med drönare innebär att hela skogsbeståndets höjd kartläggs från luften

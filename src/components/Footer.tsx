@@ -19,8 +19,10 @@ const SERVICE_LINKS = [
  */
 const KUNSKAP_LINKS = [
   { label: 'Vad kostar skogsinventering?', href: '/kunskap/skogsinventering-kostnad' },
-  { label: 'Barkborre — tidig upptäckt', href: '/kunskap/barkborre-tidigt' },
-  { label: 'Stormskada — checklista', href: '/kunskap/stormskada-checklista' },
+  { label: 'Vad kostar en skogsbruksplan?', href: '/kunskap/skogsbruksplan-kostnad' },
+  { label: 'Virkesförråd', href: '/kunskap/virkesforrad' },
+  { label: 'Granbarkborre — tecken', href: '/kunskap/barkborre-tidigt' },
+  { label: 'Stormfälld skog — checklista', href: '/kunskap/stormskada-checklista' },
   { label: 'Säsongsguide', href: '/kunskap/sasongsguide-skogsinventering' },
   { label: 'Drönare vs satellitdata', href: '/kunskap/dronare-vs-satellitdata' },
   { label: 'LiDAR vs fotogrammetri', href: '/kunskap/lidar-vs-dronare' },

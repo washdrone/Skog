@@ -6,20 +6,30 @@ import CTABand from '@/components/CTABand'
 import Link from 'next/link'
 
 export const metadata = createMetadata({
-  title: 'Checklista efter stormskada i skog',
+  title: 'Stormfälld skog: checklista för skogsägare',
   description:
-    'Steg-för-steg-checklista efter stormskada i skog. Dokumentation, försäkringsanmälan, skadeomfattning med drönare och åtgärdsplanering.',
+    'Checklista vid stormfälld skog: säkerhet, försäkring, dokumentation och när virket måste ut ur skogen. Så kartlägger du skadan utan att gå in i området.',
   path: '/kunskap/stormskada-checklista',
 })
 
 /* Från git-historik — uppdatera vid faktisk innehållsändring (synligt datum + Article-schema) */
 const ARTICLE_DATES = {
   published: '2026-03-05',
-  modified: '2026-06-02',
-  modifiedDisplay: '2 juni 2026',
+  modified: '2026-12-23',
+  modifiedDisplay: '23 december 2026',
 }
 
 const faqItems = [
+  {
+    question: 'Får man ersättning för stormfälld skog?',
+    answer:
+      'Det beror på försäkringen. Många skogsförsäkringar har en lägsta gräns för skadad areal, andel träd eller volym. Prata med försäkringsbolaget innan arbetet börjar.',
+  },
+  {
+    question: 'När måste stormfälld skog vara borta?',
+    answer:
+      'Har mer än 5 skogskubikmeter färskt barrvirke skadats inom ett hektar ska det som överstiger gränsen tas ut. I södra området är sista dag 1 juli för virke som skadats före 1 juni. I norra området är den 15 juli för virke som skadats före 15 juni. Kontrollera alltid vad som gäller hos Skogsstyrelsen.',
+  },
   {
     question: 'Hur snabbt bör jag dokumentera stormskadan?',
     answer:
@@ -28,7 +38,7 @@ const faqItems = [
   {
     question: 'Vad behöver försäkringsbolaget för underlag?',
     answer:
-      'Försäkringsbolag kräver typiskt dokumentation av skadans omfattning och beräknad volym skadat virke. Georefererade ortofoto, 3D-modeller och volymberäkningar från drönardata ger ett objektivt och detaljerat underlag som stärker ärendet.',
+      'Kraven varierar mellan bolagen. Vanligt är dokumentation av skadans omfattning och beräknad volym skadat virke. Georefererade ortofoto, 3D-modeller och volymberäkningar från drönardata ger ett objektivt och detaljerat underlag som stärker ärendet.',
   },
   {
     question: 'Kan man flyga drönare direkt efter en storm?',
@@ -100,7 +110,7 @@ export default function StormskadaChecklistaPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             howToSchema({
-              name: 'Checklista efter stormskada i skog',
+              name: 'Checklista för stormfälld skog',
               description:
                 'Steg-för-steg-guide för skogsägare efter stormskada — från säkerhetsbedömning till uppföljning.',
               steps: howToSteps,
@@ -114,9 +124,9 @@ export default function StormskadaChecklistaPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             articleSchema({
-              headline: 'Checklista efter stormskada i skog — vad ska du göra?',
+              headline: 'Stormfälld skog: checklista för skogsägare',
               description:
-                'Steg-för-steg-checklista efter stormskada i skog. Dokumentation, försäkringsanmälan, skadeomfattning med drönare och åtgärdsplanering.',
+                'Checklista vid stormfälld skog: säkerhet, försäkring, dokumentation och när virket måste ut ur skogen. Så kartlägger du skadan utan att gå in i området.',
               url: '/kunskap/stormskada-checklista',
               datePublished: ARTICLE_DATES.published,
               dateModified: ARTICLE_DATES.modified,
@@ -135,7 +145,7 @@ export default function StormskadaChecklistaPage() {
       <section className="gradient-hero section-padding">
         <div className="container-page max-w-3xl">
           <h1 className="text-display text-white sm:text-display-lg">
-            Checklista efter stormskada i skog — vad ska du göra?
+            Stormfälld skog: checklista för skogsägare
           </h1>
           <p className="mt-5 text-lg text-white/60 leading-relaxed">
             En steg-för-steg-guide för skogsägare som drabbats av stormskada.
@@ -147,7 +157,7 @@ export default function StormskadaChecklistaPage() {
       <article className="section-padding bg-white">
         <div className="container-page max-w-3xl prose-forest">
           <p>
-            Efter en stormskada i skog bör du säkerställa personlig säkerhet, kontakta ditt
+            Gå inte in i stormfälld skog ensam. När skogen har blåst ner bör du säkerställa personlig säkerhet, kontakta ditt
             försäkringsbolag och dokumentera skadan så snabbt som möjligt. Tidig och noggrann
             dokumentation stärker försäkringsärendet, ger bättre underlag för åtgärdsplanering
             och minskar risken för sekundärskador som barkborreangrepp i angränsande bestånd.
@@ -166,7 +176,7 @@ export default function StormskadaChecklistaPage() {
           <p>
             Anmäl skadan till ert försäkringsbolag så snart det är praktiskt möjligt.
             Notera ärendenummer och fråga specifikt vilken dokumentation de kräver.
-            De flesta skogförsäkringar kräver:
+            Följande underlag brukar vara till nytta:
           </p>
           <ul>
             <li>Dokumentation av skadans geografiska utbredning</li>
@@ -174,6 +184,13 @@ export default function StormskadaChecklistaPage() {
             <li>Fotodokumentation av skadeområdet</li>
             <li>Fastighetsbeteckning och beståndsinformation</li>
           </ul>
+
+          <h3>Får man ersättning för stormfälld skog?</h3>
+          <p>
+            Det beror på försäkringen. Många skogsförsäkringar har en lägsta gräns för hur stor
+            areal, hur stor andel av träden eller hur stor volym som måste vara skadad. Läs
+            villkoren och prata med bolaget innan arbetet börjar.
+          </p>
 
           <h2>Steg 3: Dokumentera med drönare</h2>
           <p>
@@ -212,6 +229,27 @@ export default function StormskadaChecklistaPage() {
             barkborren sprider sig till friska granbestånd i omgivningen.
           </p>
           <p>
+            Har mer än 5 skogskubikmeter färskt barrvirke skadats inom ett hektar måste det som
+            överstiger gränsen tas ut eller göras oanvändbart för insekterna i tid. Det står i{' '}
+            <a href="https://www.skogsstyrelsen.se/globalassets/lag-och-tillsyn/grundforeskrifter-samt-andringar/sksfs-2025-2/sksfs-2025-2-skogsstyrelsens-foreskrifter-och-allmanna-rad-om-forebyggande-av-vaxtskadegorare-for-skydd-av-skog.pdf" className="text-forest-600 underline hover:text-forest-800">Skogsstyrelsens föreskrifter</a>:
+          </p>
+          <ul>
+            <li>
+              <strong>Södra området:</strong> virke från tiden före 1 juni ska ut senast 1 juli.
+              Hit hör Gävleborgs län, större delen av Dalarna och länen söder om dem.
+            </li>
+            <li>
+              <strong>Norra området:</strong> virke från tiden före 15 juni ska ut senast 15 juli.
+              Hit hör Norrbottens, Västerbottens, Jämtlands och Västernorrlands län samt Transtrand,
+              Särna och Idre.
+            </li>
+          </ul>
+          <p>
+            För gran som skadas senare på sommaren gäller andra datum, och det finns undantag.
+            Är området som blåst ner större än 0,5 hektar ska avverkningen också{' '}
+            <a href="https://www.lansstyrelsen.se/gavleborg/natur-och-landsbygd/stormskadad-skog---information-till-skogsagare.html" className="text-forest-600 underline hover:text-forest-800">anmälas till Skogsstyrelsen</a>.
+          </p>
+          <p>
             Använd den georefererade skadekartan från drönarflygningen som underlag för att
             planera avverkningsordning och virkestransportlogistik.
           </p>
@@ -226,7 +264,7 @@ export default function StormskadaChecklistaPage() {
             under våren och sommaren för att tidigt upptäcka angrepp i angränsande
             granbestånd. Läs mer om{' '}
             <Link href="/kunskap/barkborre-tidigt" className="text-forest-600 underline hover:text-forest-800">
-              tidig barkborreinventering
+              tecken på granbarkborre
             </Link>{' '}
             och{' '}
             <Link href="/kunskap/sasongsguide-skogsinventering" className="text-forest-600 underline hover:text-forest-800">

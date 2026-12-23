@@ -5,8 +5,8 @@ import FAQ from '@/components/FAQ'
 import Link from 'next/link'
 
 export const metadata = createMetadata({
-  title: 'Skogsskadeinventering med drönare',
-  description: 'Kartlägg synliga storm-, tork- och insektsskador i skog med drönare. Få underlag för fortsatt kontroll och planering. Beskriv området och begär offert.',
+  title: 'Inventering av skogsskador efter storm',
+  description: 'Ta reda på var skogen är skadad och hur stort området är. Karta över skogsskador efter storm, torka och granbarkborre, som underlag för försäkring och åtgärder.',
   path: '/tjanster/skogsskadeinventering',
 })
 
@@ -85,8 +85,8 @@ export default function SkogsskadeinventeringPage() {
         serviceId="skogsskadeinventering"
         breadcrumbLabel="Skogsskadeinventering"
         breadcrumbParent={{ label: 'Tjänster', href: '/tjanster' }}
-        headline="Kartlägg skogsskador med drönare"
-        intro="Få en överblick över synliga skador efter storm, torka eller misstänkta insektsangrepp. Kartunderlaget hjälper dig avgränsa berörda områden och planera fortsatt kontroll. Tidiga barkborreangrepp kan vara svåra att se från luften och behöver bedömas i fält."
+        headline="Inventering av skogsskador efter storm, torka och insekter"
+        intro="Var är skogen skadad, och hur stort är området? Vi kartlägger synliga skador med drönare så att du slipper gå in bland fallna träd. Kartan hjälper dig avgränsa berörda områden och planera fortsatt kontroll. Tidiga barkborreangrepp kan vara svåra att se från luften och behöver bedömas i fält."
         relatedLinks={[
           { label: 'Skogsinventering', href: '/tjanster/skogsinventering' },
           { label: 'Trädhöjdsmätning', href: '/tjanster/tradhojdsmatning' },
@@ -135,7 +135,7 @@ export default function SkogsskadeinventeringPage() {
         </ul>
 
         <h2>Vad behöver kontrolleras i fält?</h2>
-        <p>En missfärgad trädkrona visar var en närmare kontroll kan behövas. Bilden ensam fastställer inte skadeorsaken. Läs om <Link className="underline" href="/kunskap/barkborre-tidigt">tidiga tecken på granbarkborre</Link> eller använd vår <Link className="underline" href="/kunskap/stormskada-checklista">checklista efter storm</Link> för att prioritera nästa besök.</p>
+        <p>En missfärgad trädkrona visar var en närmare kontroll kan behövas. Bilden ensam fastställer inte skadeorsaken. Läs om <Link className="underline" href="/kunskap/barkborre-tidigt">tecken på granbarkborre</Link> eller använd vår <Link className="underline" href="/kunskap/stormskada-checklista">checklista efter storm</Link> för att prioritera nästa besök. Vi kan också flyga med multispektral kamera, som visar skillnader i ljus som ögat inte ser. Den visar var träd kan vara stressade, men inte varför. Se även <Link className="underline" href="/kunskap/sasongsguide-skogsinventering">när på året en flygning passar bäst</Link>.</p>
 
         <h2>Kombinera med andra tjänster</h2>
         <p>
