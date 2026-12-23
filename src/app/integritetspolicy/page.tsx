@@ -25,18 +25,19 @@ export default function IntegritetspolicyPage() {
       <h2>2. Vilka uppgifter vi samlar in</h2>
       <ul>
         <li><strong>Offertförfrågningar:</strong> Företagsnamn, kontaktperson, e-postadress, uppdragsbeskrivning och eventuell fastighetsbeteckning som du anger i formuläret.</li>
-        <li><strong>Webbplatsanvändning:</strong> Anonymiserad besöksstatistik via Google Analytics (om aktiverat), inklusive sidvisningar, geografiskt område och enhet.</li>
+        <li><strong>Webbplatsanvändning:</strong> Besöksstatistik via Google Analytics, bara om du har tillåtit analys. Den omfattar sidvisningar, ungefärligt område, enhet, skickade formulär och klick på vår e-postadress.</li>
       </ul>
 
       <h2>3. Ändamål och rättslig grund</h2>
       <ul>
         <li><strong>Offerthantering:</strong> Vi behandlar dina uppgifter för att besvara din förfrågan (berättigat intresse).</li>
-        <li><strong>Webbanalys:</strong> Vi använder anonymiserad besöksstatistik för att förbättra webbplatsen (berättigat intresse). IP-adresser anonymiseras.</li>
+        <li><strong>Webbanalys:</strong> Vi använder besöksstatistik för att förbättra webbplatsen (ditt samtycke). Du kan när som helst ta tillbaka samtycket under Cookieinställningar längst ned på sidan.</li>
       </ul>
 
       <h2>4. Lagring och delning</h2>
       <p>
         Personuppgifter lagras så länge det behövs för att fullgöra ändamålet, normalt högst 12 månader efter senaste kontakt.
+        Uppgifter i Google Analytics sparas i 14 månader.
         Vi delar inte dina uppgifter med tredje part utom i den mån det krävs för att leverera tjänsten
         (t.ex. e-postleverantör för att skicka bekräftelse).
       </p>
