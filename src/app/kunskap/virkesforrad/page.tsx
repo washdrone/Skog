@@ -30,7 +30,7 @@ const faqItems = [
   {
     question: 'Vad är normalt virkesförråd per hektar?',
     answer:
-      'Snittet på produktiv skogsmark i Sverige är 141 skogskubikmeter per hektar, enligt SLU:s Skogsdata 2025. Det varierar från 104 i norra Norrland till 178 i Götaland. Skog som är redo att avverkas har betydligt mer.',
+      'Snittet på produktiv skogsmark i Sverige är 142 skogskubikmeter per hektar, enligt SLU:s Riksskogstaxering. Det varierar från 105 i norra Norrland till 177 i Götaland. Skog som är redo att avverkas har betydligt mer.',
   },
   {
     question: 'Var kan jag hitta en tabell för virkesförråd?',
@@ -114,17 +114,17 @@ export default function VirkesforradPage() {
               <tr className="border-b-2 border-slate-200"><th className="py-3 pr-4 text-left font-semibold text-slate-900">Del av landet</th><th className="py-3 pr-4 text-left font-semibold text-slate-900">Snitt, m³sk per hektar</th></tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
-              <tr><td className="py-3 pr-4 font-medium text-slate-700">Norra Norrland</td><td className="py-3 pr-4 text-slate-600">104</td></tr>
-              <tr><td className="py-3 pr-4 font-medium text-slate-700">Södra Norrland</td><td className="py-3 pr-4 text-slate-600">139</td></tr>
+              <tr><td className="py-3 pr-4 font-medium text-slate-700">Norra Norrland</td><td className="py-3 pr-4 text-slate-600">105</td></tr>
+              <tr><td className="py-3 pr-4 font-medium text-slate-700">Södra Norrland</td><td className="py-3 pr-4 text-slate-600">140</td></tr>
               <tr><td className="py-3 pr-4 font-medium text-slate-700">Svealand</td><td className="py-3 pr-4 text-slate-600">155</td></tr>
-              <tr><td className="py-3 pr-4 font-medium text-slate-700">Götaland</td><td className="py-3 pr-4 text-slate-600">178</td></tr>
-              <tr><td className="py-3 pr-4 font-medium text-slate-700">Hela Sverige</td><td className="py-3 pr-4 text-slate-600">141</td></tr>
+              <tr><td className="py-3 pr-4 font-medium text-slate-700">Götaland</td><td className="py-3 pr-4 text-slate-600">177</td></tr>
+              <tr><td className="py-3 pr-4 font-medium text-slate-700">Hela Sverige</td><td className="py-3 pr-4 text-slate-600">142</td></tr>
             </tbody>
           </table>
           <p>
-            Siffrorna gäller produktiv skogsmark utanför formellt skyddade områden 2020–2024, enligt{' '}
-            <a href="https://www.slu.se/globalassets/ew/org/centrb/rt/dokument/skogsdata/skogsdata_2025_web.pdf" className="text-forest-600 underline hover:text-forest-800">SLU:s Skogsdata 2025</a>. De är snitt för all skog, från nyplanterat till gammalt. Jämför
-            därför inte ett enskilt bestånd med snittet utan att ta hänsyn till åldern.
+            Siffrorna gäller produktiv skogsmark utanför formellt skyddade områden, femårsmedelvärde med mittår 2023, enligt{' '}
+            <a href="https://skogsstatistik.slu.se/" className="text-forest-600 underline hover:text-forest-800">SLU:s Riksskogstaxering</a>. De är snitt för all skog, från nyplanterat till gammalt. Jämför
+            därför inte ett enskilt bestånd med snittet utan att ta hänsyn till åldern. Snitt per län finns på våra <Link href="/platser" className="text-forest-600 underline hover:text-forest-800">länssidor</Link>.
           </p>
 
           <h2>Tre sätt att ta reda på hur mycket du har</h2>

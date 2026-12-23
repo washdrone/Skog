@@ -180,3 +180,12 @@
 - **Google Business Profile**: Finns ej; ägaren vill skapa en (extern åtgärd).
 - **GA4**: Mät-ID G-D0DFLHDVJM bekräftat med reservation ("bör stämma").
 - **OG-bild**: Designad variant framtagen 2026-08-03 (ersätter genererad placeholder).
+
+## Uppdatering 2026-12-23: länssidor
+
+- **Skogssiffror per län** (areal, ägare, virkesförråd, huggningsklass, beståndstyp): KONTROLLERADE mot SLU, Riksskogstaxeringen, tabell 3.1a, 3.3 och 3.19, mittår 2023. Hämtade ur skogsstatistik.slu.se 2026-12-23. Uppdateras årligen i maj.
+- **Storm och skador**: Skogsstyrelsens rapport 2026/05 (Johannes, skyfall, Jämtland, Värmland), pressmeddelanden 2022-04-06 (gles ungskog), 2026-05-26 (kvarliggande virke) och 2026-08-13 (betesskador), SVT (stormen Dave), SLU:s ungskogsinventering 2022.
+- **Utelämnat**: erfarenhet i ett visst län, utryckningstider och flygsäsong per län. Fanns på de gamla sidorna för Dalarna, Jämtland och Västernorrland men var inte verifierat.
+- **Alla 21 län** har egna sidor (ägarens besked 2026-12-23: rikstäckande). Sidan Stockholm & Uppsala är delad i två.
+- **Köpa skog**: priser per m³sk är mäklarstatistik för första halvåret 2026 (329, 561 och 930 kr), kontrollerade i två medier. Förvärvstillstånd: länsstyrelsen och skogsvårdslagen 10 a §. Pris per hektar är räkneexempel. Ses över efter nästa halvårsstatistik.
+- **Struket**: krav på tillstånd i svårföryngrad skog (Gotland). Kravet är upphävt sedan 2010.

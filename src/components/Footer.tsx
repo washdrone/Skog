@@ -20,6 +20,7 @@ const SERVICE_LINKS = [
 const KUNSKAP_LINKS = [
   { label: 'Vad kostar skogsinventering?', href: '/kunskap/skogsinventering-kostnad' },
   { label: 'Vad kostar en skogsbruksplan?', href: '/kunskap/skogsbruksplan-kostnad' },
+  { label: 'Köpa skog: pris och checklista', href: '/kunskap/kopa-skog' },
   { label: 'Virkesförråd', href: '/kunskap/virkesforrad' },
   { label: 'Granbarkborre — tecken', href: '/kunskap/barkborre-tidigt' },
   { label: 'Stormfälld skog — checklista', href: '/kunskap/stormskada-checklista' },

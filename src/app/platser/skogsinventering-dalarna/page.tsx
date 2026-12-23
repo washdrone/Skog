@@ -1,143 +1,69 @@
 import { createMetadata } from '@/lib/metadata'
-import { breadcrumbSchema, faqSchema } from '@/lib/schema'
-import Breadcrumbs from '@/components/Breadcrumbs'
-import FAQ from '@/components/FAQ'
-import CTABand from '@/components/CTABand'
-import RegionLinks from '@/components/RegionLinks'
+import LanSida from '@/components/LanSida'
 import Link from 'next/link'
 
+const PATH = '/platser/skogsinventering-dalarna'
+
 export const metadata = createMetadata({
-  title: 'Skogsinventering med drönare i Dalarna',
+  title: "Skogsinventering i Dalarna efter stormen Johannes",
   description:
-    'Drönarbaserad skogsinventering i Dalarna. Vi kartlägger privat och bolagsägd skog — från Siljansbygden till de fjällnära skogarna i norr.',
-  path: '/platser/skogsinventering-dalarna',
+    "Skogsinventering i Dalarna: se vad som står kvar efter stormen Johannes, hur mycket virke som är normalt i länet och vad en ny mätning kostar.",
+  path: PATH,
 })
+
+const FACTS = [
+  { value: "1,9 milj. ha", label: "produktiv skogsmark utanför skyddade områden" },
+  { value: "42 %", label: "ägs av enskilda skogsägare" },
+  { value: "132 m³sk/ha", label: "virkesförråd i snitt, landet 142" },
+  { value: "58 %", label: "av skogsmarken är tallskog" },
+]
 
 const FAQ_ITEMS = [
   {
-    question: 'Hur fungerar drönarinventering i Dalarnas kuperade terräng?',
+    question: "Hur mycket skog fällde stormen Johannes i Dalarna?",
     answer:
-      'Vi anpassar flygplaneringen efter terrängens höjdskillnader för att säkerställa jämn datakvalitet. I kuperade områden krävs noggrannare planering av flygvägar, men slutresultatet blir lika tillförlitligt som i plan terräng. Vi har erfarenhet av att arbeta i varierad topografi.',
+      "Hela stormen fällde omkring 11 miljoner skogskubikmeter. Dalarna och Gävleborg stod tillsammans för 95 procent, enligt Skogsstyrelsen.",
   },
   {
-    question: 'Kan ni flyga i fjällnära skog i västra Dalarna?',
+    question: "Behöver jag en ny skogsbruksplan efter stormen?",
     answer:
-      'Ja. Vi utför uppdrag även i fjällnära skogsområden. Dessa områden kan ha särskilda restriktioner gällande naturskydd och rennäring, vilket vi tar hänsyn till vid planering. Kontakta oss så utreder vi förutsättningarna för just ditt område.',
+      "Inte alltid. Är skadorna små räcker det ofta att uppdatera de bestånd som drabbats. Har mycket virke försvunnit stämmer varken volym eller åtgärdsförslag, och då bör planen göras om.",
   },
   {
-    question: 'Arbetar ni med skogsbolag i Dalarna?',
+    question: "Kan ni mäta där det ligger stormfällda träd?",
     answer:
-      'Ja. Vi utför uppdrag åt både privata skogsägare och skogsbolag. För större skogsinnehav planerar vi flerdagsuppdrag och kan anpassa leveranserna efter bolagets GIS-system och arbetsflöden.',
-  },
-  {
-    question: 'Vilken tid på året är bäst för flygning i Dalarna?',
-    answer:
-      'Huvudsäsongen sträcker sig från maj till september, då ljusförhållanden och väder ger bäst förutsättningar. Tidig vår och sen höst kan fungera beroende på snöläge. Vid akuta behov, exempelvis efter stormskador, kan vi mobilisera utanför huvudsäsongen.',
+      "Ja. Mätning från luften kräver inte att någon går in bland träden, vilket är den farligaste delen.",
   },
 ]
 
 export default function DalarnaPage() {
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            breadcrumbSchema([
-              { name: 'Hem', url: '/' },
-              { name: 'Platser', url: '/platser' },
-              { name: 'Dalarna', url: '/platser/skogsinventering-dalarna' },
-            ])
-          ),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqSchema(FAQ_ITEMS)),
-        }}
-      />
-
-      <Breadcrumbs items={[{ label: 'Platser' }, { label: 'Dalarna' }]} />
-
-      <header className="relative overflow-hidden gradient-hero py-14 sm:py-20">
-        <div className="absolute inset-0 bg-grid" />
-        <div className="relative container-page max-w-3xl mx-auto text-center">
-          <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-            Skogsinventering med drönare i Dalarna
-          </h1>
-          <p className="mt-4 mx-auto max-w-2xl text-lg leading-relaxed text-white/60">
-            Professionell drönarbaserad kartläggning av skog i Dalarnas län. Anpassad för ett av Sveriges mest skogrika landskap — från Siljansbygdens blandskogar till fjällnära barrskog i väster.
-          </p>
-        </div>
-      </header>
-
-      {/* Regional content */}
-      <section className="section-padding">
-        <div className="container-page max-w-3xl mx-auto">
-          <div className="prose prose-slate max-w-none">
-            <h2 className="text-heading-xl text-slate-900">Drönarinventering anpassad för Dalarnas skogslandskap</h2>
-            <p>
-              Dalarna är ett av Sveriges mest skogrika län. Skogen täcker en betydande del av länets yta och utgör en central del av regionens ekonomi och kulturlandskap. Här finns allt från produktiva granskogar i de östra delarna till gles fjällnära skog vid den norska gränsen, och blandskog runt Siljan och i Bergslagen.
-            </p>
-            <p>
-              Skogsägandet i Dalarna är en blandning av privata skogsägare, skogsbolag och allmänningsskogar. Många privata fastigheter har ägts i generationer och förvaltas med långsiktiga mål. Drönarbaserad inventering ger dessa skogsägare ett kostnadseffektivt sätt att hålla skogsbruksplaner aktuella utan att genomföra omfattande och tidskrävande fältinventeringar.
-            </p>
-            <p>
-              Terrängen i Dalarna varierar kraftigt — från flacka moränmarker i de sydöstra delarna till branta bergsluttningar och djupa dalgångar i fjällkedjan. Denna variation ställer krav på noggrann flygplanering. Vi anpassar våra uppdrag efter lokala förhållanden och säkerställer att datakvaliteten är konsekvent oavsett terräng. Leveranser sker i SWEREF99 TM och kan importeras direkt i pcSKOG, QGIS eller ArcGIS.
-            </p>
-            <p>
-              För skogsbolag med stora innehav i Dalarna erbjuder drönarinventering en möjlighet att löpande övervaka beståndsutveckling, identifiera skador och planera åtgärder baserat på aktuella data. Vid stormfällning, insektsangrepp eller andra akuta händelser kan vi snabbt mobilisera och leverera skadeunderlag för att påskynda insatser och försäkringsärenden.
-            </p>
-
-            <h2 className="text-heading-xl text-slate-900">Områden vi täcker i Dalarna</h2>
-            <ul>
-              <li>Östra Dalarna — Borlänge, Falun, Hedemora och omgivande skogsmark</li>
-              <li>Siljansbygden — Mora, Leksand, Rättvik och kringliggande skogsområden</li>
-              <li>Västra Dalarna — Malung-Sälen, Vansbro och fjällnära skogar</li>
-              <li>Södra Dalarna — Avesta, Ludvika och Bergslagsskogarna</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      {/* Services */}
-      <section className="relative bg-cream-200/50 section-padding overflow-hidden">
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-forest-500/[0.03] blur-[100px]" />
-        <div className="container-page relative">
-          <div className="text-center">
-            <span className="badge">Tjänster i Dalarna</span>
-            <h2 className="mt-4 text-heading-xl text-slate-900 sm:text-display">Tillgängliga tjänster</h2>
-            <p className="mx-auto mt-4 max-w-2xl text-slate-500">
-              Samtliga våra drönarbaserade mättjänster är tillgängliga i Dalarna.
-            </p>
-          </div>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              { label: 'Arealmätning', href: '/tjanster/skogsinventering' },
-              { label: 'Inventering & översikt', href: '/tjanster/bestandsinventering' },
-              { label: 'Avverkningsunderlag', href: '/tjanster/skogsbruksplan-underlag' },
-              { label: 'Skogsskadeinventering', href: '/tjanster/skogsskadeinventering' },
-              { label: 'Planträkning', href: '/tjanster/plantrakning' },
-              { label: 'Trädhöjdsmätning', href: '/tjanster/tradhojdsmatning' },
-            ].map((svc) => (
-              <Link
-                key={svc.href}
-                href={svc.href}
-                className="rounded-2xl border border-slate-200/80 bg-white p-5 text-center text-sm font-medium text-slate-700 transition-all duration-300 hover:border-forest-200 hover:shadow-lg hover:shadow-forest-500/[0.05] hover:-translate-y-0.5"
-              >
-                {svc.label}
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <RegionLinks current="dalarna" />
-
-
-      <FAQ items={FAQ_ITEMS} />
-      <CTABand ctaHref="/offert" />
-    </>
+    <LanSida
+      region="dalarna"
+      path={PATH}
+      name="Dalarna"
+      lead="Stormen Johannes ändrade förutsättningarna för många skogsägare i Dalarna. En ny mätning visar vad som står kvar, vad som ligger och vad planen bör utgå från."
+      facts={FACTS}
+      faq={FAQ_ITEMS}
+    >
+      <h2>Stämmer din skogsbruksplan fortfarande?</h2>
+      <p>Stormen Johannes fällde i slutet av december 2025 omkring 11 miljoner skogskubikmeter. <a href="https://www.skogsstyrelsen.se/globalassets/om-oss/rapporter/rapporter-2026/rapport-2026-05-skogsskador-i-sverige-2025.pdf" className="text-forest-600 underline hover:text-forest-800">Dalarna och Gävleborg stod för 95 procent av volymen</a>. En skogsbruksplan som gjordes före stormen kan därför visa virke som inte längre finns.</p>
+      <p>Det påverkar mer än avverkningen. Volymen används också när skog ska värderas, belånas, delas i ett arvskifte eller säljas. Börja med de bestånd där du vet att det blåst ner träd och uppdatera sedan resten.</p>
+      <h2>Kontrollera kanterna och granen</h2>
+      <p>Efter en storm står ofta nya, oskyddade kanter kvar mot luckorna. Granar som skadats men fortfarande står är yngelplats för granbarkborren. Skogsstyrelsen har även konstaterat blå praktbagge på stående skog i Dalarna.</p>
+      <ul>
+        <li>Läs <Link href="/kunskap/stormskada-checklista" className="text-forest-600 underline hover:text-forest-800">checklistan för stormfälld skog</Link> innan du beställer arbete.</li>
+        <li>Lär dig <Link href="/kunskap/barkborre-tidigt" className="text-forest-600 underline hover:text-forest-800">tecknen på granbarkborre</Link>.</li>
+        <li>Få skadorna på karta med en <Link href="/tjanster/skogsskadeinventering" className="text-forest-600 underline hover:text-forest-800">skogsskadeinventering</Link>.</li>
+      </ul>
+      <p>Är området som blåst ner större än 0,5 hektar ska avverkningen <a href="https://www.lansstyrelsen.se/dalarna/natur-och-landsbygd/stormskadad-skog.html" className="text-forest-600 underline hover:text-forest-800">anmälas till Skogsstyrelsen</a>.</p>
+      <h2>Tallens län</h2>
+      <p>Tallskog täcker 58 procent av skogsmarken i Dalarna, granskog bara 18 procent. Enskilda ägare har 42 procent, privata aktiebolag 33 procent och övriga 25 procent. Snittet på 132 skogskubikmeter per hektar motsvarar 6 600 på en fastighet med 50 hektar skog. Siffran bygger på fem års mätningar och visar inte fullt ut vad stormen tog.</p>
+      <p>I nordvästra Dalarna finns också fjällnära skog, där slutavverkning kräver tillstånd.</p>
+      <h2>Vad kostar det att mäta om?</h2>
+      <p>Pris och vad som ingår hittar du på sidan om <Link href="/kunskap/skogsinventering-kostnad" className="text-forest-600 underline hover:text-forest-800">skogsinventeringens kostnad</Link>. Ska planen göras om, jämför med <Link href="/kunskap/skogsbruksplan-kostnad" className="text-forest-600 underline hover:text-forest-800">vad en skogsbruksplan kostar</Link>.</p>
+      <h2>Kommuner i Dalarna</h2>
+      <p>Avesta, Borlänge, Falun, Gagnef, Hedemora, Leksand, Ludvika, Malung-Sälen, Mora, Orsa, Rättvik, Smedjebacken, Säter, Vansbro och Älvdalen.</p>
+    </LanSida>
   )
 }
