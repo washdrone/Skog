@@ -120,7 +120,7 @@ export async function POST(request: Request) {
     }
 
     if (!delivered) {
-      return NextResponse.json({ success: false, error: 'Förfrågan kunde inte tas emot. Kontakta oss via e-post eller telefon.' }, { status: 502 })
+      return NextResponse.json({ success: false, error: 'Förfrågan kunde inte tas emot. Mejla oss på info@timberdrone.se.' }, { status: 502 })
     }
 
     return NextResponse.json({ success: true })

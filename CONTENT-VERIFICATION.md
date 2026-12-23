@@ -67,7 +67,7 @@
 | # | Påstående | Var det används | Status | Verifierad av | Datum |
 |---|-----------|-----------------|--------|---------------|-------|
 | D1 | E-post: info@timberdrone.se | Schema, CTABand, kontaktsida | VERIFIERAD | Ägaren (chat) | 2026-08-03 |
-| D2 | Telefon: 076-309 66 96 | business-data.ts, schema, footer, om-oss, offert | VERIFIERAD | Ägaren | 2026-06-11 |
+| D2 | Telefon | — | UTELÄMNAS — ägarens beslut 2026-12-23: inget telefonnummer på sajten | Ägaren (chat) | 2026-12-23 |
 | D3 | Juridiskt bolagsnamn/org.nr/adress | — | UTELÄMNAS — ägarens beslut: TimberDrone profileras fristående, inga bolagsuppgifter på sajten | Ägaren | 2026-06-11 |
 | D4 | Sociala medier | — | FINNS EJ — ägarens besked 2026-08-03: inga profiler; utelämnas | Ägaren (chat) | 2026-08-03 |
 | D5 | Domän: www.timberdrone.se | Alla canonical-URLer, sitemap, robots | VERIFIERAD | Ägaren (chat) | 2026-08-03 |
