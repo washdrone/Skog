@@ -5,7 +5,7 @@ import nodemailer from 'nodemailer'
  *
  * Ordning: 1) förfrågan sparas, 2) mejlet skickas, 3) resultatet noteras.
  * Misslyckas mejlet finns förfrågan kvar i lagringen, och larmet säger till.
- * Resend används bara så länge SMTP_PASS saknas. Ta bort den när SMTP är testat.
+ * Går det inte att ansluta görs ett nytt försök, och därefter provas Resend om nyckeln finns kvar.
  * Loggarna får aldrig innehålla kundens uppgifter.
  */
 export interface Lead {
@@ -32,6 +32,12 @@ export interface LeadResult {
 const env = (name: string) => process.env[name]?.trim() || undefined
 
 async function store(fn: string, args: Record<string, unknown>): Promise<boolean> {
+  // Ett omförsök: lagringen är det som gör att en förfrågan inte kan försvinna.
+  for (let attempt = 0; attempt < 2; attempt++) if (await storeOnce(fn, args)) return true
+  return false
+}
+
+async function storeOnce(fn: string, args: Record<string, unknown>): Promise<boolean> {
   const url = env('LEAD_STORE_URL'), apikey = env('LEAD_STORE_APIKEY'), key = env('LEAD_STORE_KEY')
   if (!url || !apikey || !key) return false
   try {
@@ -83,10 +89,16 @@ export async function deliverLead(lead: Lead): Promise<LeadResult> {
   const host = env('SMTP_HOST'), user = env('SMTP_USER'), pass = env('SMTP_PASS'), resend = env('RESEND_API_KEY')
   let error = 'NOT_CONFIGURED'
   let mailed = false
-  try {
-    if (host && user && pass) { await sendSmtp(lead, user, pass); mailed = true }
-    else if (resend) { await sendResend(lead, resend); mailed = true }
-  } catch (err) { error = errorCode(err) }
+  if (host && user && pass) {
+    for (let attempt = 0; attempt < 2 && !mailed; attempt++) {
+      try { await sendSmtp(lead, user, pass); mailed = true }
+      catch (err) { error = errorCode(err); if (error === 'EAUTH') break }
+    }
+  }
+  if (!mailed && resend) {
+    try { await sendResend(lead, resend); mailed = true }
+    catch (err) { error = `${error}/${errorCode(err)}`.slice(0, 80) }
+  }
 
   if (!mailed) console.error('Lead delivery failed', { code: error, saved })
   if (saved) await store('sajt_forfragan_status', { p_id: id, p_mejlad: mailed, p_fel: mailed ? null : error })

@@ -3,7 +3,7 @@ import { deliverLead } from '@/lib/mailer'
 import { COMPANY } from '@/lib/seo/business-data'
 
 export const runtime = 'nodejs'
-export const maxDuration = 30
+export const maxDuration = 60
 
 interface LeadData {
   foretag: string
