@@ -1,10 +1,9 @@
 import { NextResponse } from 'next/server'
-import { Resend } from 'resend'
+import { deliverLead } from '@/lib/mailer'
 import { COMPANY } from '@/lib/seo/business-data'
 
-function getResend() {
-  return new Resend(process.env.RESEND_API_KEY)
-}
+export const runtime = 'nodejs'
+export const maxDuration = 30
 
 interface LeadData {
   foretag: string
@@ -89,6 +88,10 @@ export async function POST(request: Request) {
       )
     }
 
+    if (/[\r\n]/.test(data.epost + data.foretag + data.kontaktperson + data.uppdragstyp)) {
+      return NextResponse.json({ error: 'Kontrollera formulärfälten.' }, { status: 400 })
+    }
+
     let delivered = false
     const webhookUrl = process.env.LEAD_WEBHOOK_URL
     if (webhookUrl) {
@@ -103,21 +106,25 @@ export async function POST(request: Request) {
       } catch { console.error('[LEAD] Webhook delivery failed') }
     }
 
-    // Send email notification to info@timberdrone.se
-    if (process.env.RESEND_API_KEY) {
-      try {
-        const { data: emailResult, error: emailError } = await getResend().emails.send({
-          from: `${COMPANY.name} Formulär <formular@timberdrone.se>`,
-          to: COMPANY.email,
-          replyTo: data.epost,
-          subject: `Offertförfrågan: ${data.foretag || data.kontaktperson} – ${data.uppdragstyp}`,
-          html: buildEmailHtml(data),
-        })
+    const text = ([
+      ['Företag', data.foretag], ['Kontaktperson', data.kontaktperson], ['E-post', data.epost],
+      ['Område/kommun', data.omrade], ['Fastighetsbeteckning', data.fastighetsbeteckning],
+      ['Uppdragstyp', data.uppdragstyp], ['Uppskattad areal', data.areal && `${data.areal} ha`],
+      ['Leverans', data.leverans.join(', ')], ['Tillägg', data.tillagg.join(', ')],
+      ['Tidsram', data.tidsram], ['Meddelande', data.meddelande],
+    ] as [string, string][]).filter(([, value]) => value).map(([label, value]) => `${label}: ${value}`).join('\n')
 
-        if (!emailError && emailResult?.id) delivered = true
-        else console.error('[LEAD] Email delivery failed')
-      } catch { console.error('[LEAD] Email delivery failed') }
-    }
+    const result = await deliverLead({
+      siteName: COMPANY.name,
+      to: COMPANY.email,
+      replyTo: data.epost,
+      subject: `Offertförfrågan: ${data.foretag || data.kontaktperson} – ${data.uppdragstyp}`,
+      html: buildEmailHtml(data),
+      text,
+      data: Object.fromEntries([...stringFields, 'leverans', 'tillagg'].map(key => [key, raw[key]])),
+      resendFrom: `${COMPANY.name} Formulär <formular@timberdrone.se>`,
+    })
+    if (result.ok) delivered = true
 
     if (!delivered) {
       return NextResponse.json({ success: false, error: 'Förfrågan kunde inte tas emot. Mejla oss på info@timberdrone.se.' }, { status: 502 })
