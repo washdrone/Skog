@@ -12,7 +12,7 @@ export interface Lead {
   /** Tekniskt avsändarnamn, t.ex. sajtens namn. */
   siteName: string
   to: string
-  replyTo: string
+  replyTo?: string
   subject: string
   html: string
   text: string
@@ -82,25 +82,39 @@ async function sendResend(lead: Lead, key: string): Promise<void> {
 /** Bara felkoden, aldrig serverns svarstext: den kan innehålla adresser. */
 const errorCode = (err: unknown) => String((err as { code?: unknown })?.code ?? 'UNKNOWN').slice(0, 40)
 
-export async function deliverLead(lead: Lead): Promise<LeadResult> {
-  const id = crypto.randomUUID()
-  const saved = await store('sajt_forfragan_spara', { p_id: id, p_uppgifter: { amne: lead.subject, ...lead.data } })
-
+/** Provar SMTP två gånger och därefter Resend, om nyckeln finns. */
+async function send(lead: Lead): Promise<{ mailed: boolean; error: string }> {
   const host = env('SMTP_HOST'), user = env('SMTP_USER'), pass = env('SMTP_PASS'), resend = env('RESEND_API_KEY')
   let error = 'NOT_CONFIGURED'
-  let mailed = false
   if (host && user && pass) {
-    for (let attempt = 0; attempt < 2 && !mailed; attempt++) {
-      try { await sendSmtp(lead, user, pass); mailed = true }
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try { await sendSmtp(lead, user, pass); return { mailed: true, error } }
       catch (err) { error = errorCode(err); if (error === 'EAUTH') break }
     }
   }
-  if (!mailed && resend) {
-    try { await sendResend(lead, resend); mailed = true }
+  if (resend) {
+    try { await sendResend(lead, resend); return { mailed: true, error } }
     catch (err) { error = `${error}/${errorCode(err)}`.slice(0, 80) }
   }
+  return { mailed: false, error }
+}
 
+const setStatus = (id: string, mailed: boolean, error: string) =>
+  store('sajt_forfragan_status', { p_id: id, p_mejlad: mailed, p_fel: mailed ? null : error })
+
+export async function deliverLead(lead: Lead): Promise<LeadResult> {
+  const id = crypto.randomUUID()
+  const saved = await store('sajt_forfragan_spara', { p_id: id, p_uppgifter: { amne: lead.subject, ...lead.data } })
+  const { mailed, error } = await send(lead)
   if (!mailed) console.error('Lead delivery failed', { code: error, saved })
-  if (saved) await store('sajt_forfragan_status', { p_id: id, p_mejlad: mailed, p_fel: mailed ? null : error })
+  if (saved) await setStatus(id, mailed, error)
   return { ok: mailed || saved, mailed, saved }
+}
+
+/** Skickar en förfrågan som redan är sparad. */
+export async function redeliverLead(id: string, lead: Lead): Promise<boolean> {
+  const { mailed, error } = await send(lead)
+  if (!mailed) console.error('Lead redelivery failed', { code: error })
+  await setStatus(id, mailed, error)
+  return mailed
 }
